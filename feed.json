@@ -1,30 +1,30 @@
 {
   "kind": "market",
-  "updated_at": "2026-12-30T05:47:44.772851+09:00",
+  "updated_at": "2026-12-30T06:04:52.183590+09:00",
   "status": {
     "state": "partial",
-    "checked_at": "2026-12-30T05:47:44.772851+09:00",
-    "latest_article_at": "2026-12-30T05:15:09+09:00",
-    "articles": 20,
+    "checked_at": "2026-12-30T06:04:52.183590+09:00",
+    "latest_article_at": "2026-12-30T05:00:00+09:00",
+    "articles": 22,
     "sections": {
       "美国股市 / US Market": 6,
-      "日本株式市場 / Japan Market": 6,
+      "日本株式市場 / Japan Market": 8,
       "宏观经济与投资 / Macro & Investment": 8
     },
     "shortfalls": {},
-    "translations_missing": 5
+    "translations_missing": 10
   },
   "articles": [
     {
       "date": "2026.12.30",
-      "published_at": "2026-12-30T05:15:09+09:00",
-      "headline": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
-      "source": "Boston Herald",
-      "url": "https://www.bostonherald.com/2026/12/29/financial-markets-travel-tech/",
+      "published_at": "2026-12-30T04:10:22+09:00",
+      "headline": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/arm-holdings-is-down-59-from-its-june-high-what-will-it-take-to-get-back-to-450?ref=tikrblog",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "By ALEX VEIGA, AP Business Writer U. S. stocks fell Tuesday as shares in big technology and travel-related companies weighed on the market for the second day in a row. The S&P 500 was down 0.5% in afternoon trading after drifting between small gains and losses in the early going. The Nasdaq composite dropped 0.7%, and the Dow Jones Industrial Average fell 67 points, or 0.1%, as of 2:16 p.",
-      "summary_zh": ""
+      "summary": "Arm Holdings is down 59% from its June high, impacted by the unwinding of the AI chip trade, weak smartphone royalties, and questions raised by short seller Hunterbrook regarding SoftBank Group's role in its revenue and debt risk. Arm reported September-quarter revenue of $1.44 billion, marking its fifth straight quarter of growth above 20%. Analysts expect fiscal 2029 normalized EPS to reach $4.16, while management expects up to $2 billion of AGI CPU revenue across fiscal 2027 and 2028, with first deliveries in the January-to-March quarter.",
+      "summary_zh": "Arm Holdings 自 6 月高点下跌 59%，受到 AI 芯片交易退潮、智能手机版税疲软以及做空机构 Hunterbrook 对软银集团在 Arm 营收中作用和债务风险质疑的影响。 Arm 公布的 9 月季度营收达到 $1.44 billion，连续第五个季度实现超过 20% 的增长。 分析师预计 2029 财年归一化每股收益将达到 $4.16，而管理层预计在 2027 和 2028 财年期间将实现高达 $2 billion 的 AGI CPU 营收，首批交付将于 1 月至 3 月季度进行。"
     },
     {
       "date": "2026.12.30",
@@ -34,30 +34,41 @@
       "url": "https://247wallst.com/investing/2026/12/29/sk-hynix-slides-4-alongside-micron-as-chinas-cxmt-comes-off-a-pentagon-blacklist-despite-starting-hbm4e-production-ahead-of-schedule/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "SK Hynix Slides 4% Alongside Micron as China’s CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule Memory stocks are giving back ground as Washington clears a path for China’s largest dynamic random-access memory (DRAM) producer, and one of the biggest memory makers is caught in the pullback. Sk Hynix (NASDAQ:SKHY) shares have slipped to $117.09 in afternoon trading, down 4%.",
-      "summary_zh": ""
+      "summary": "SK Hynix shares dropped 4% to $117.09 alongside Micron amid broader market pressure and the Pentagon's decision to remove China's ChangXin Memory Technologies (CXMT) from its list of Chinese military companies. Despite this competitive pressure and a 30% decline from its July 10 close, SK Hynix previously reported Q3 2026 revenue of $78.88 billion, up 327.9% year over year. Additionally, the company announced on December 26 that it has started mass production of HBM4E, its next-generation high-bandwidth memory, ahead of its original 2027 schedule.",
+      "summary_zh": "在更广泛的市场压力以及五角大楼决定将中国最大的动态随机存取内存制造商长辛内存技术（CXMT）从中国军事公司名单中移除的背景下，SK Hynix 股价下跌 4% 至 $117.09，美光科技也随之下跌。 尽管面临这种竞争压力且较 7 月 10 日收盘价下跌 30%，SK Hynix 此前公布的 2026 财年第三季度营收为 $78.88 billion，同比增长 327.9%。 此外，该公司于 12 月 26 日宣布已提前于原定的 2027 年计划开始量产其下一代高带宽内存 HBM4E。"
     },
     {
       "date": "2026.12.30",
-      "published_at": "2026-12-30T02:57:00+09:00",
+      "published_at": "2026-12-30T02:57:07+09:00",
       "headline": "Tesla Has Started 3 Years in a Row With a Brutal Drop: Why Bulls Buy the Dip",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/29/tesla-has-started-3-years-in-a-row-with-a-brutal-drop-why-bulls-buy-the-dip/",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-started-3-years-row-175707338.html",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Tesla Has Started 3 Years in a Row With a Brutal Drop: Why Bulls Buy the Dip Tesla (NASDAQ:TSLA | TSLA Price Prediction) has opened each of the last three years with a first-quarter decline. Shares fell 29.24% in Q1 2024, 31.67% in Q1 2025 and 15.14% in Q1 2026. This year the stock never fully recovered. It now trades at $385.83, down 14.21% year to date. The business underneath has kept moving, though.",
-      "summary_zh": ""
+      "summary": "Tesla shares trade near $386, down 14% year to date, after opening the year with a first-quarter decline for the third consecutive year. Despite cautious Wall Street ratings and an average target of $407.37, consensus estimates call for 2027 EPS of $2.1603 on about 14.5% revenue growth. The bull case is supported by scaling Robotaxi operations, surging active FSD subscriptions to 1.74 million, early Optimus production in Fremont, nearly sold-out 2027 Megapack energy production, and $45.45 billion in cash.",
+      "summary_zh": "特斯拉股价交投于 $386 附近，年内下跌 14%，这是其连续第三年以一季度下跌开启全年行情。 尽管华尔街评级谨慎且平均目标价为 $407.37，市场共识估计 2027 年每股收益为 $2.1603，营收增长约 14.5%。 看多理由则受到不断扩大的 Robotaxi 业务、激增至 1.74 million 的活跃 FSD 订阅量、弗里蒙特的早期 Optimus 生产、几乎售罄的 2027 年 Megapack 能源产能以及 $45.45 billion 现金储备的支持。"
+    },
+    {
+      "date": "2026.12.30",
+      "published_at": "2026-12-30T02:02:00+09:00",
+      "headline": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/29/broadcom-ceo-hock-tan-sold-17-million-of-stock-last-week-the-shares-have-surged-29-in-a-month-should-investors-worry/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Broadcom CEO Hock Tan sold 43,836 shares for a combined value of $17,212,647 across two transactions on December 21 and December 23, amid a 29% monthly rally in the stock. Several other Broadcom executives also executed open-market sales, bringing total insider sales to $26,205,774. The insider activity follows Broadcom's Q4 FY2026 report on December 9, which showed revenue of $35.44 billion, up 96.7% year over year, and an adjusted EPS of $3.91, driven by AI semiconductor revenue reaching $22.3 billion.",
+      "summary_zh": "博通首席执行官 Hock Tan 在该股票月内上涨 29% 的背景下，于 12 月 21 日和 12 月 23 日分两笔交易出售了 43,836 股股票，总价值达 $17,212,647。 其他几位博通高管也进行了公开市场抛售，使内部人士总抛售额达到 $26,205,774。 此次内部人士操作发生于博通 12 月 9 日发布 2026 财年第四季度财报之后，该财报显示营收为 $35.44 billion，同比增长 96.7%，调整后每股收益为 $3.91，主要受 AI 半导体营收达到 $22.3 billion 的推动。"
     },
     {
       "date": "2026.12.29",
-      "published_at": "2026-12-29T21:17:56+09:00",
-      "headline": "Stock Prices & Quotes with Live Stock Market Charts",
-      "source": "CoinCodex",
-      "url": "https://coincodex.com/stocks/",
+      "published_at": "2026-12-29T22:06:00+09:00",
+      "headline": "Futures point lower in holiday-shortened week, with travel and tech sector leading way down",
+      "source": "The Tribune-Democrat",
+      "url": "https://www.tribdem.com/news/business/futures-point-lower-in-holiday-shortened-week-with-travel-and-tech-sector-leading-way-down/article_4e0eb800-ffe6-52f2-9850-368326a1e94d.html",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "A stock is a type of security that represents ownership in a company. Stockholders enjoy various rights, for example the right to dividends and the right to vote on the company’s directors. These rights will vary on a case-by-case basis depending on the specific company and its jurisdiction. Investors buy stock in the expectation of profit, either with the intent of selling their shares later at a higher price, or holding for a longer period of time to benefit from dividend payments.",
-      "summary_zh": ""
+      "summary": "Trading in the final, holiday-shortened week of 2026 opened slowly in Hong Kong, with major indexes pointing lower for a second consecutive day amid geopolitical uncertainty. S&P 500 futures slipped 0.1% on Tuesday, while Dow Jones Industrial Average futures and Nasdaq futures both fell 0.2%, though the tech-heavy Nasdaq index remains on track to break a two-month losing streak.",
+      "summary_zh": "2026 年最后一个因假期缩短的交易周在香港缓慢开局，受地缘政治不确定性影响，各大主要指数连续第二天走低。 标普 500 指数期货于周二下跌 0.1%，道琼斯工业平均指数期货和纳斯达克期货均下跌 0.2%，不过这个以科技股为主的纳斯达克指数仍有望打破两个月的连跌势头。"
     },
     {
       "date": "2026.12.29",
@@ -71,15 +82,15 @@
       "summary_zh": ""
     },
     {
-      "date": "2026.12.29",
-      "published_at": "2026-12-29T15:30:00+09:00",
-      "headline": "Trump’s Power To Move Wall Street Is Fading, Says Analyst — Flags Bigger Threats To Markets In 2027",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-power-move-wall-street-063013569.html",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Futurum Group CEO Daniel Newman said on Monday that President Donald Trump's ability to move Wall Street through social media posts has weakened as investors become desensitized to geopolitical shocks, trade tensions, and inflation swings. Newman noted that tech stocks like Advanced Micro Devices, Broadcom, Marvell Technology, and Alphabet have suffered significant pullbacks despite strong earnings. He also called Washington's semiconductor trade policy confusing at best due to mixed export restrictions. Looking ahead to 2027, Newman suggested investors will quickly look past the military escalation in Cuba and instead focus on larger threats such as the Federal Reserve, inflation, the Iran conflict, and the new political landscape in Washington following the midterm elections.",
-      "summary_zh": "Futurum Group首席执行官Daniel Newman周一表示，随着投资者对地缘政治冲击、贸易紧张局势以及通货膨胀波动的麻木，美国总统特朗普通过社交媒体帖子左右华尔街的能力正在减弱。 Newman指出，尽管Advanced Micro Devices、Broadcom、Marvell Technology和Alphabet的财报表现强劲，但这些科技股已经遭受了显著回调。 他还称华盛顿的半导体贸易政策“充其量令人困惑”，因为美国在收紧出口限制的同时又放松了对中国芯片制造商的限制。 展望2027年，Newman暗示投资者将迅速抛开古巴的军事升级，转而关注美联社、通货膨胀、伊朗冲突以及国会中期选举后华盛顿新的政治格局等更大威胁。"
+      "date": "2026.12.30",
+      "published_at": "2026-12-30T05:00:00+09:00",
+      "headline": "稼ぎすぎ批判やソニー生命の経営･･･2026年の金融を知る取材メモ5選",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOUB291120Z21C26A2000000/",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "「金融取材メモ」は取材を統括するキャップや大手金融機関を担当するサブキャップらが執筆するコラムです。 担当記者ならではの視点で金融機関が直面している問題や今後の経営課題を論じています。 2026年にアクセス数の多かった上位5本を紹介します。 （1）3メガ悩ます「稼ぎすぎ批判」 日銀利上げで純利益3000億円押し上げ 日銀の金融政策決定会合が4月下旬に迫り、銀行界で利上げの行方に関心が高まっている。 0.25%の利上げに動いた場合、3メガバンクグループの純利益は3000億円近く押し上げられる見通しだ。 「金利ある世界」で政府の財政負担が増すのとは対照的に、民間の金融機関でマネーが生まれる。 …記事を読む （2）金銭詐取疑いで揺れるソニー生命 含み損処理で新たな火種 ソニー生命保険が顧客からの金銭詐取疑い発覚を受け、契約者の一斉調査に乗り出した。",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.30",
@@ -89,8 +100,8 @@
       "url": "https://diamond.jp/articles/-/406903",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "2026年の日経平均株価は、中東情勢の緊迫化による一時的な変動はあったもののAIブームに支えられ、6月25日には7万2366.3円の史上最高値を記録した。 その後は高値警戒感やメモリー価格高騰によるAI投資減速の懸念から下落し、10月中旬のコアウィーブ・ショックを経て調整局面が続いている。 12月24日の終値は6万0615.39円となり、前年末比では20.4％高い水準で、4年連続の2桁上昇となる見通しである。 2027年については、景気拡大の継続や円高に振れないドル円相場、米国株の上昇基調を背景に、日経平均株価は上昇基調を維持するとみられている。 一方で、米国のAI関連企業がもつ3兆ドルの簿外債務の問題がテールリスクとして注意が必要であるとされている。",
-      "summary_zh": "2026年的日经平均股价尽管受到中东局势紧张一度引发波动，但在AI热潮支撑下，于6月25日创下7万2366.3日元的历史最高纪录。 随后由于高位警惕感以及对内存价格暴涨导致AI投资减速的担忧而下跌，在经历了10月中旬的CoreWeave冲击后，目前持续处于调整阶段。 12月24日的收盘价为6万0615.39日元，较上年底上涨20.4%，有望实现连续4年达到两位数涨幅。 关于2027年，在经济持续扩张、美元兑日元汇率未向日元升值方向倾斜以及美股持续上涨趋势的背景下，日经平均股价预计明年将维持上升基调。 另一方面，美国AI相关企业拥有的3兆美元表外债务问题被视为需要注意的尾部风险。"
+      "summary": "2026年は4年連続の二けた上昇 足元は調整続くが、年央まではAIブームがけん引 2026年の日経平均株価を振り返ると、かなり振れ幅の激しい展開だったと総括できる（図表1）。 1月5日に前年末比1493円高い5万1832.8円でスタートし、中東情勢の緊迫化などによる一時的な振れはありながらも、AIブームに支えられ年央にかけて上昇が加速。 6月25日には7万2366.3円の史上最高値を付けた。 しかし、高値警戒感やメモリー価格高騰によりAI投資が減速しかねないとの懸念などから下落に転じ、10月中旬の「コアウィーブ・ショック」（米国のAI特化型クラウド企業コアウィーブ社の財務不安をきっかけにAI・半導体関連株が急落）などを経て、今も調整局面が続いている。 約1週間前の12月24日の日経平均株価（終値）は60615.39円で、6月25日のピークからは1万1751円、16.2％低いが、25年12月末と比べれば1万0276円、20.4％高い水準となっている。",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.30",
@@ -100,8 +111,19 @@
       "url": "https://diamond.jp/articles/-/406868",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "2026年夏以降、AI関連銘柄は収益性の課題やデータセンター建設を巡る不透明感から乱高下している。 さらに、AIの急速な成長を背景に金融機関等へのサイバー攻撃が増加し、既存の暗号が突破されるという安全性への懸念が深刻なリスクとして浮上している。 これに対抗するため、量子コンピューターの解読攻撃に耐える次世代暗号技術「PQC（耐量子計算機暗号）」への移行に関心が高まっている。 米国家安全保障局は2026年12月2日に早期移行を求める要請を出し、米ハイテク大手9社もNISTのPQC基準に基づく暗号方式への早期移行を支持する共同声明を発表した。 また、NISTは現行暗号の廃止に向けたPQC移行の前倒しスケジュールを公開する方針を示した。 こうした中、ビットコインなどの暗号資産も現行暗号システムが破られる不安から売り込まれている。 AIの持続的進化に伴い、2027年はサイバーセキュリティーの強化とPQC移行が主要なテーマになると指摘されている。",
-      "summary_zh": "自2026年夏季以来，由于收益性问题以及围绕数据中心建设的不确定性，AI相关股票出现剧烈波动。 此外，在AI迅猛发展的背景下，针对金融机构等的网络攻击有所增加，现有加密技术被攻破的安全性担忧作为严重风险浮出水面。 为了对抗这一风险，各方对转向能够抵御量子计算机解密攻击的下一代加密技术“PQC（耐量子计算密码）”的关注度不断提高。 美国国家安全局于2026年12月2日发布了要求尽早过渡的请求，9家美国大型科技企业也发表了联合声明，支持尽早过渡到基于NIST的PQC标准的加密方式。 同时，NIST表示将公布旨在废除现有加密技术的PQC过渡提前时间表。 在此情况下，比特币等加密资产也因担心现有加密系统被破解遭到抛售。 随着AI的持续进化，2027年强化网络安全和过渡到PQC预计将成为主要的主题。"
+      "summary": "AI関連銘柄が乱高下しているが、不安材料は収益性や信用不安だけではない。 ここにきて安全性の問題が台頭しているのだ。 特に警戒されるのが既存の暗号が揺らぐリスクだが、その対抗策として注目されているのが「PQC（＝耐量子計算機暗号）」である。 連載『株式相場の歩き方』の本稿では次世代暗号技術のPQCが注目される理由を解説しつつ、株式市場で注目すべき関連7銘柄をピックアップする。 （経済ジャーナリスト 和島英樹） 27年はサイバーセキュリティーに注目 次世代暗号PQCへの移行が加速か 2026年夏以降、AI（人工知能）関連銘柄が乱高下している。 収益性への課題や信用不安、データセンター建設を巡る不透明感が台頭しているからだ。 だが、AIに対する懸念はそれだけではない。 ここにきて深刻なリスクとして台頭しているのが「安全性への懸念」である。 実際、足元ではAIの劇的な成長を背景に金融機関などへのサイバー攻撃が増加。",
+      "summary_zh": ""
+    },
+    {
+      "date": "2026.12.29",
+      "published_at": "2026-12-29T17:36:00+09:00",
+      "headline": "日経平均、3日ぶり反発で808円高 半導体装置株に買い戻し、アドバンテストと東エレクで303円押し上げ",
+      "source": "BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/1c2626d8-a916-49f1-bf21-077505f979fa",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "日経平均、3日ぶり反発で808円高 半導体装置株に買い戻し、アドバンテストと東エレクで303円押し上げ 29日の東京株式市場で日経平均株価は3日ぶりに反発し、前日比808円54銭高の6万755円81銭で取引を終えた。 上げ幅は800円を超え、ほぼ一日の高値圏で大引けを迎えた。 前日まで軟調だった半導体製造装置関連株を中心に買い戻しが入ったほか、韓国株の上昇や人工知能（AI）関連の電線株・電子部品株への物色が相場を押し上げた。 東証株価指数（TOPIX）や東証グロース市場250指数も上昇した。 前日の米国株式市場は反落した。 米国によるキューバへの軍事攻撃を受けて地政学的リスクへの警戒感が強まったことや、米国の半導体輸出規制強化を巡る懸念からハイテク株が売られたことが背景にあった。 ただ、終盤にかけて半導体関連株に買い戻しが入り、主要株価指数は下げ幅を縮小していた。",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.29",
@@ -111,19 +133,8 @@
       "url": "https://crypto-times.jp/news-nikkei-808-yen-60755-close-1229/",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "日経平均株価は29日に前日比808円高の6万755円で取引を終え、3営業日ぶりに6万円台を回復した。 米半導体株の上昇を受けた買い戻しが広がり、アドバンテストが3.3%高、東京エレクトロンが2.9%高となるなど、値がさの半導体2銘柄だけで上げ幅の約4割を占めた。 東証プライムでは33業種中27業種が上昇し、キオクシアやソフトバンクグループも反発した。 しかし、市場の売買代金は約2.6兆円と低調であり、海外投資家の休暇による少ない注文で指数が大きく動いたため、新たな買い手が増えた様子はなく、売られた分の戻しに過ぎないとみられている。 年明け1月1日には中国向け半導体輸出規制を強める米国の法律が成立する見通しであり、4日の取引開始からの売りや、1ドル=162円台後半まで進んだ円安に対する政府の為替介入への警戒感が強まっている。",
-      "summary_zh": "日经平均股价在29日收盘时较前一日上涨808日元，报6万0755日元，时隔三个交易日重回6万日元大关。 受美国半导体股票上涨影响，回购盘扩大，Advantest上涨3.3%，东京电子上涨2.9%，仅这两只高价半导体股票就占了涨幅的约四成。 在东证Prime市场的33个行业中有27个行业上涨，铠侠和软银集团也出现反弹。 然而，市场的成交额约为2.6万亿日元，表现低迷，由于海外投资者假期导致订单较少而使指数大幅波动，并没有出现新增买盘的迹象，被认为仅是此前遭抛售后的反弹。 预计在新年1月的第1天，美国将通过旨在加强对中国半导体出口限制的法律，4日开盘后可能面临抛售压力，同时对于日元贬值至1美元兑162日元后半段的情况，市场对政府外汇干预的警惕感正在增强。"
-    },
-    {
-      "date": "2026.12.29",
-      "published_at": "2026-12-29T08:01:40+09:00",
-      "headline": "オープンAIが2027年上場？13％のオープンAI株を保有するソフトバンクは吉と出るか凶と出るか",
-      "source": "@DIME アットダイム",
-      "url": "https://dime.jp/genre/2183129/",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "オープンAIの上場観測が浮上し、ITメディアなどは2027年2月末の株式公開案の協議や、年明け早々向けた上場準備を報じている。 当初見込まれていた2026年中から延期された背景には、ハイテク株の不安定な値動きや、目標とする1兆ドルの時価総額達成の難しさがある。 オープンAIは、2026年7月～9月に巨額の営業赤字と385億ドルの最終赤字を計上するなど、先行投資で多額の赤字を出している。 一方、ソフトバンクグループは10月1日に100億ドルを追加出資し、累計出資額は646億ドルとなり、持分比率は13％に達している。 ソフトバンクは会計上、オープンAIの株式評価額の変動を損益として計上しており、上場時に市場から低い評価を受けた場合には数兆円規模の巨額な評価損が発生する可能性がある。 オープンAIとアームはソフトバンクの保有株式価値の75％を占めており、AI市況の悪化やオープンAIの上場が期待外れに終わった場合、財務戦略や社債発行条件に重大な影響を与える恐れがある。",
-      "summary_zh": "有关OpenAI即将上市的猜测浮现，IT媒体等报道了其正在协商2027年2月底公开募股的方案以及力争在年初尽快做好上市准备。 从最初预计的2026年内推迟，其背景是高科技股的不稳定走势以及难以达成1万亿美元的市值目标。 OpenAI在2026年7月至9月期间录得巨额营业亏损和385亿美元的净亏损，由于前期投资而产生了巨额赤字。 另一方面，软银集团于10月1日追加投资100亿美元，累计出资额达到646亿美元，持股比例达到13％。 软银在会计上将OpenAI股票估值的变动计入损益，如果在上市时受到市场的低评价，可能会产生数万亿日元规模的巨额评估损失。 OpenAI和Arm占软银所持股票价值的75％，如果AI市场行情恶化或OpenAI的上市结果不及预期，可能会对财务战略和公司债发行条件产生重大影响。"
+      "summary": "29日の日経平均株価は前日比808円高の6万0755円で3営業日ぶりに反発し、6万円台を回復してこの日の最高値で引けた。 前日の米国市場での半導体株上昇を受け、アドバンテストや東京エレクトロンなどの買い戻しが広がったことが指数を押し上げ、2銘柄だけで上げ幅の約4割を占めた。 東証プライムでは33業種のうち27業種が上昇した。 前場の売買代金は約2.6兆円と少なく、年末の薄商いの中での動きとなった。 30日の大納会を控え、6万円台で年を越す可能性が高いとみられている一方、1月1日に成立見通しの米国の対中半導体輸出規制強化や円安に対する警戒感も出ている。",
+      "summary_zh": "29日东京股市日股平均指数较前一日上涨808日元至60,755日元，实现三个交易日来首次反弹，收复6万日元大关并以全天最高价收盘。 受前一日美国市场半导体股上涨影响，爱凌测试与东京电子等股票遭到回购，拉动指数上涨，仅这两只股票就占了涨幅的约四成。 东证主板33个行业中有27个行业上涨。 上午的交易额约为2.6万亿日元，表现相对冷清，属于年末交投清淡之下的行情。 在30日纳会（年内最后交易日）到来之前，市场普遍认为很有可能在6万日元上方跨年，但同时也对预计于1月1日生效的美国加强对华半导体出口管制以及日元贬值保持警惕。"
     },
     {
       "date": "2026.12.30",
@@ -133,8 +144,8 @@
       "url": "https://www.gaitame.com/media/entry/2026/12/30/004441",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "日経平均株価は大幅反発し、一目均衡表の雲の下限を上回ってスタートし6万円を回復した。 6日ぶりの陽線で高値引けとなり、RSIは64.8％から70.8％に上昇した。 転換線の上昇などが株価を押し上げ、直近の終値ベースの高値や各種抵抗線を超えられるか、あるいは上値・下値メドの各水準が焦点となる。",
-      "summary_zh": "日经平均股价大幅反弹，突破一目均衡表云层下限开盘并收复60000日元。 日经平均形成6个交易日以来的首根阳线且以最高价收盘，RSI从64.8%升至70.8%。 转换线上行等因素推动了股价上涨，接下来的焦点在于能否突破近期收盘高点及各项阻力线，市场上也列举了多重上方和下方目标位。"
+      "summary": "日経平均株価は大幅反発し、一目均衡表の雲の下限である6万0122円を上回ってスタートして上値を伸ばし、6日ぶりの陽線で高値引けとなって6万円を回復した。 RSIは64.8%から70.8%に上昇し、一目均衡表の転換線が上向きに転じたことが株価を押し上げる要因となった。 直近の終値ベースの高値である12月21日の6万1438円を超えられるかや、抵抗線を超えて底入れパターンが完成するかどうかが焦点となる。 上値メドには12月22日の6万1653円や12月4日の6万2157円などが挙げられ、下値メドには6万円の心理的節目や12月28日の安値5万9787円などが意識されている。",
+      "summary_zh": "日股平均指数大幅反弹，开盘高于一目均衡表云层下限60,122日元并进一步扩大涨幅，形成六个交易日以来的首根阳线且以高位收盘，重新收复6万日元。 RSI从64.8%上升至70.8%，一目均衡表转换线转为向上是推高股价的因素之一。 焦点在于能否突破近期收盘高点即12月21日的61,438日元，以及能否突破阻力线完成筑底形态。 上方目标包括12月22日的61,653日元和12月4日的62,157日元等，下方目标则关注6万日元心理关口以及12月28日的低点59,787日元等。"
     },
     {
       "date": "2026.12.29",
@@ -144,8 +155,19 @@
       "url": "https://finance.yahoo.co.jp/news/detail/1a70bd67974d767fad2a7d59c2891812c2177b30",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "12月29日に調査機関が投資判断を最上位で継続し、目標株価を引き上げた銘柄が発表された。 大成建設は東海東京が14200から14500へ、大林組は東海東京が3600から4300へ引き上げた。 日本電気硝子、HOYA、東京センチュリーはJPモルガンがそれぞれ目標株価を引き上げ、ANAホールディングスはゴールドマン・サックス証券が3500から3900へ引き上げた。",
-      "summary_zh": "12月29日，多家调查机构维持对部分股票的最高评级并上调了目标价。 大成建设获东海东京将目标价由14200上调至14500，大林组获东海东京由3600上调至4300。 日本电气硝子、HOYA、东京森特力均获摩根大通上调目标价，ANA控股获高盛证券将目标价由3500上调至3900。"
+      "summary": "12月29日に調査機関が投資判断を最上位で継続し、目標株価を引き上げた銘柄が発表された。 大成建設は東海東京が強気を継続し目標株価を1万4200円から1万4500円へ引き上げたほか、大林組は東海東京が強気で3600円から4300円へ引き上げた。 日本電気硝子はJPモルガンが強気で5500円から6000円へ引き上げ、HOYAはJPモルガンが強気で3万円から3万1000円へ引き上げた。 東京センチュリーはJPモルガンが強気で3000円から3100円へ引き上げ、ANAホールディングスはゴールドマン・サックス証券が買いで3500円から3900円へ引き上げた。",
+      "summary_zh": "12月29日，研究机构公布了维持最高投资评级并上调目标价的股票名单。 大成建设获东海东京维持强劲评级，目标价从14,200日元上调至14,500日元；大林组获东海东京维持强劲评级，目标价从3,600日元上调至4,300日元。 日本电气玻璃获摩根大通维持强劲评级，目标价从5,500日元上调至6,000日元；HOYA获摩根大通维持强劲评级，目标价从30,000日元上调至31,000日元。 东京世纪租赁获摩根大通维持强劲评级，目标价从3,000日元上调至3,100日元；全日空控股获高盛证券维持买入评级，目标价从3,500日元上调至3,900日元。"
+    },
+    {
+      "date": "2026.12.29",
+      "published_at": "2026-12-29T15:39:48+09:00",
+      "headline": "日経平均大引け 3日ぶり反発 808円高の6万0755円",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQOFL2900Q0Z21C26A2000000/",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "29日の東京株式市場で日経平均株価は3営業日ぶりに反発し、前日比808円54銭高の6万0755円81銭で取引を終えた。 上昇率は1.35%だった。 前日の米国市場における半導体株の上昇を受けて、アドバンテストや東京エレクトロンなどの半導体関連銘柄に買いが入った。 さらに日経平均先物に対して海外投機筋とみられる買いが継続した。 日経平均は大引けにかけて上げ幅を拡大し、この日の最高値で引けた。 米軍のキューバ攻撃がサプライチェーンに及ぼす影響は限定的と受け止められたため、市場でリスク回避の動きは広がらなかった。",
+      "summary_zh": "29日东京股市日股平均指数时隔三个交易日反弹，收盘报60,755.81日元，较前一交易日上涨808.54日元，涨幅为1.35%。 受前一日美国市场半导体股上涨提振，爱凌测试与东京电子等半导体相关股票获得买盘支撑。 此外，海外投机者被认为持续买入日股平均指数期货。 日股平均指数在临近收盘时扩大涨幅，并以全天最高价收盘。 由于美军对古巴的攻击对供应链的影响被认为有限，市场上并未出现广泛的避险情绪。"
     },
     {
       "date": "2026.12.30",
@@ -155,8 +177,8 @@
       "url": "https://primexbt.com/news/oil-prices-ease-despite-gulf-tanker-attacks-as-iran-sets-terms-for-talks/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Oil prices eased on Tuesday despite attacks on shipping near the Strait of Hormuz and Iran's terms for talks. WTI crude futures fell 69 cents, or 0.86%, to $79.20 a barrel, while Brent fell 58 cents, or 0.64%, to $89.57. The UK Maritime Trade Operations reported an unidentified projectile exploding near a tanker south of Al Faw and an outbound tanker struck off Khasab, Oman, while the US military destroyed an Iranian sea drone. SS WealthStreet founder Sugandha Sachdeva stated that the diplomatic impasse may persist and revived the geopolitical risk premium. WTI futures have gained around 40% and Brent nearly 50% this year due to supply constraints, and US Strategic Petroleum Reserve crude stocks fell to 255.7 million barrels last week.",
-      "summary_zh": "尽管霍尔木兹海峡附近发生针对船只的袭击且伊朗提出了谈判条件，但油价周二仍有所回落。 美国WTI原油期货下跌69美分，即0.86%，跌至每桶$79.20，布伦特原油期货下跌58 cent，即0.64%，跌至$89.57。 英国海上贸易行动办公室报告称，阿尔法夫以南一艘油轮附近发生不明飞行物爆炸，另一艘出港油轮在阿曼海斯卜附近遭到袭击，同时美军摧毁了一架伊朗海上无人机。 SS WealthStreet创始人Sugandha Sachdeva表示，外交僵局可能会持续，这复苏了地缘政治风险溢价。 由于供应紧张，今年WTI期货已上涨约40%，布伦特上涨近50%，美国战略石油储备的原油库存上周降至2.557亿桶。"
+      "summary": "Oil prices eased on Tuesday despite fresh attacks on shipping in and near the Strait of Hormuz and Iran's announcement of strict terms for talks with the United States. US West Texas Intermediate futures fell 69 cents, or 0.86%, to $79.20 a barrel, while Brent crude futures dropped 58 cents, or 0.64%, to $89.57. Both contracts had risen earlier due to the Hormuz attacks. The United Kingdom Maritime Trade Operations reported an explosion near a tanker south of Iraq's Al Faw and a separate strike on an outbound tanker in the Strait of Hormuz off Khasab, Oman, while the US military destroyed an Iranian sea drone. SS WealthStreet founder Sugandha Sachdeva stated that the diplomatic impasse may persist. Despite the dip, WTI has gained around 40% and Brent nearly 50% this year due to supply constraints from the war in Iran and Ukrainian attacks on Russian energy infrastructure, with US strategic petroleum reserves falling to 255.7 million barrels last week.",
+      "summary_zh": "尽管霍尔木兹海峡及附近海域的航运再次遭到袭击，且伊朗设定了与美国对话的严苛条件，石油价格周二仍有所回落。 美国西德克萨斯中质原油期货下跌69美分，跌幅0.86%，至每桶$79.20；布伦特原油期货下跌58美分，跌幅0.64%，至$89.57。 受海峡袭击消息影响，这两种原油合约盘初曾一度上涨。 英国海上贸易行动办公室报告称，伊拉克法奥以南的一艘油轮附近发生爆炸，另一艘驶离油轮在阿曼卡萨布附近的霍尔木兹海峡遭到打击，同时美军摧毁了一架伊朗海上无人机。 SS WealthStreet创始人苏甘达·萨奇代娃表示，外交僵局可能会持续。 尽管出现回落，由于伊朗战争和乌克兰对俄罗斯能源基础设施的袭击导致供应受限，今年WTI原油期货已上涨约40%，布伦特原油上涨近50%，美国战略石油储备上周降至255.7百万桶。"
     },
     {
       "date": "2026.12.30",
@@ -166,8 +188,8 @@
       "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/market-upheaval/slideshow/137145147.cms",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Geopolitical conflicts, inflation and the AI boom reshaped global markets in 2026. US Treasury Secretary Scott Bessent intervened to support the Japanese yen and increased buybacks of longer-dated debt in the $32 trillion US Treasuries market. SpaceX and Anthropic IPOs created wealth, while oil shipments through the Strait of Hormuz faced disruption, sending tanker rates above $1 million per day and helping TotalEnergies secure trading profits over $1 billion. A US soldier earned over $400,000 from wagers on the Venezuela operation, and South Korea's Kospi doubled in the first half before reversing. Turkey's stock market suffered a $150 billion rout after an MSCI warning, Leopold Aschenbrenner's Situational Awareness fund experienced a sharp reversal, and Bitcoin declined amid a $6.3 billion Binance theft while Arini's hedge fund losses reached 35%.",
-      "summary_zh": "地缘政治冲突、通胀和人工智能热潮重塑了2026年的全球市场。 美国财政部长斯科特·贝森特进行干预以支持日元，并在规模达$32万亿的美国国债市场加大了长期债务回购力度。 SpaceX和Anthropic的预期IPO创造了巨大财富，同时通过霍尔木兹海峡的石油运输受到干扰，油轮运费飙升至每天$100万以上，并帮助道达尔能源实现了超过$10亿美元的贸易利润。 一名美国士兵从委内瑞拉行动的相关赌注中获得了超过$40万美元的收益，韩国综合股价指数在上半年翻倍后出现逆转。 在MSCI发出警告后，土耳其股市遭遇了$1500亿美元的暴跌，利奥波德·阿申布伦纳的Situational Awareness基金经历了剧烈逆转，比特币在币安发生$$6.3 billion被盗事件的背景下出现下跌，Arini对冲基金的损失达到了35%。"
+      "summary": "Geopolitical conflicts, inflation and the AI boom reshaped global markets in 2026. While much of the action emanated from two centres of power, namely Washington and Silicon Valley, investors witnessed spectacular gains, devastating losses and controversial trades, making it an extraordinary year for financial markets.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.29",
@@ -177,8 +199,8 @@
       "url": "https://eu.36kr.com/en/p/4133109425792772",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The US Dollar Index rose by about 8.0% as of December 25 compared to the beginning of 2026, defying expectations of a weaker dollar. Three driving forces include the Federal Reserve resuming interest rate hikes, with the target range raised by 25 basis points to 3.75%–4.00% in September 2026 and another 25 basis points in December, alongside dot plot revisions pointing to a median forecast of 4.6% for the end of 2027. Meanwhile, the European Central Bank and the Bank of Japan raised interest rates three times by 75 basis points each, but the 2-year Treasury yield spread widened. Additionally, US economic growth remained strong with annualized third-quarter GDP growth at 4.3% and core PCE inflation rising to 3.4% in November, prompting longer-duration Fed tightening.",
-      "summary_zh": "截至2025年底，国际机构对2026年美元走势的主流判断是走弱或在较弱水平震荡，但实际情况完全不同。 截至12月25日，美元指数较年初上涨了约8.0%。 背后有三大驱动力：首先是美联储重启加息，2026年9月将联邦基金利率目标区间上调25个基点至3.75%–4.00%，并在12月再次加息25个基点，点阵图显示2027年底利率预测中值大幅上修至4.6%。 与此同时，欧洲央行和日本央行分别加息三次、累计幅度各为75个基点，但2年期国债收益率利差持续扩大。 此外，美国经济增长保持韧性，2026年第三季度GDP环比折年率高达4.3%，11月核心PCE通胀率升至3.4%，这促使美联储需要以更强力度和更长时间来加息。"
+      "summary": "At the end of 2025, the mainstream judgment of international institutions on the trend of the US dollar in 2026 is that it will weaken further or fluctuate at a weaker level, but the reality is completely different. Since 2026, the US Dollar Index has presented a market trend of \"fluctuating to build momentum first, then accelerating upward\"; as of December 25, the US Dollar Index has risen by about 8.0% compared with the beginning of the year.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.29",
@@ -188,8 +210,8 @@
       "url": "https://longbridge.com/en/news/309913800",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "US military action against Cuba boosted safe-haven demand, strengthening the US dollar while pressuring gold, crude oil, and Bitcoin. US stocks closed slightly lower as Trump approved chip export control legislation. The Dow fell 0.11% to 50,481.92, the S&P 500 dropped 0.16% to 7,418.97, and the Nasdaq declined 0.38% to 25,090.63. A-Shares saw the Shanghai Composite dip 0.11% to 3,553.67, while the Hang Seng Index dropped 1.38% to 22,383.55. WTI crude fell 1.29% to $79.89 per barrel and Brent dropped 0.72% to $90.15 per barrel. COMEX gold fell 1.18% to $3,588.20 per ounce, and Bitcoin fell 1.17% to $48,663.95. Top developments included China submitting a Draft Artificial Intelligence Law to the National People's Congress, mainland China's financial sector facing AI hacker incursions, and US military strikes destroying facilities at Havana Port.",
-      "summary_zh": "美国对古巴的军事行动推高了避险需求，支撑美元走强并对黄金、原油和比特币价格构成压力。 受特朗普批准芯片出口管制立法影响，美股全线微幅收跌，道指下跌0.11%至50,481.92点，标普500指数下跌0.16%至7,418.97点，纳斯达克指数下跌0.38%至25,090.63点。 A股方面，上证指数下跌0.11%至3,553.67点；香港恒生指数下跌1.38%至22,383.55点。 WTI 2月原油期货下跌1.29%至每桶$79.89，布伦特2月原油期货下跌0.72%至每桶$90.15。 COMEX 12月黄金期货下跌1.18%至每盎司$3,588.20，比特币下跌1.17%至$48,663.95。 其他要闻包括中国将《人工智能法》草案提请全国人大常委会初次审议、中国内地金融业首次遭遇AI黑客袭击，以及美军对古巴哈瓦那港军事设施实施精准打击。"
+      "summary": "- US military action against Cuba boosted safe-haven demand, strengthening the US dollar while pressuring gold, crude oil, and Bitcoin prices. … Market Overview U. S. military strikes on Cuba boosted safe-haven demand, strengthening the dollar and pressuring gold and Bitcoin, while crude oil gave back its geopolitical premium; U. S. stocks closed slightly lower across the board amid thin year-end trading.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.29",
@@ -199,8 +221,8 @@
       "url": "https://grafa.com/en/news/united-states/global-stocks-rise-cuba-strike-chip-export-fears?utm_source=rss&utm_medium=feed&utm_campaign=united-states",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Global stocks edged higher on Tuesday as investors looked past the US military strike on Cuba and recovered from recent technology-led losses. The STOXX 600 gained 0.1%, while S&P 500 and Nasdaq futures traded flat, and gold and oil prices also advanced. Investors are currently watching Federal Reserve meeting minutes, potential interest rate increases, and proposed US restrictions on advanced chip exports to China.",
-      "summary_zh": "全球股市周二小幅走高，投资者选择忽视美国对古巴的军事行动，并从近期科技股主导的跌势中恢复。 斯托克600指数上涨0.1%，标普500指数和纳斯达克指数期货持平，黄金和原油价格也实现上涨。 投资者目前正密切关注美联储会议纪要、潜在的利率上调以及美国对华先进芯片出口限制提案。"
+      "summary": "Key points - Global stocks edged higher on Tuesday as investors looked past the US military strike on Cuba and recovered from recent technology-led losses. - The STOXX 600 gained 0.1%, while S&P 500 and Nasdaq futures traded flat; gold and oil prices also advanced. - Investors are watching Federal Reserve meeting minutes, potential interest rate increases and proposed US restrictions on advanced chip exports to China.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.29",
@@ -210,8 +232,8 @@
       "url": "https://jen.jiji.com/partners/nation/20261228NATION-40075170/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The Japanese yen fell to 162.78 per US dollar, its weakest level since July, pressured by thin year-end liquidity and renewed dollar demand following US military strikes on Cuba. SMBC Nikko Securities senior strategist Rinto Maruyama noted that holiday-thinned liquidity amplified market movements and dollar buying. Despite the Bank of Japan raising its policy rate to 1.5% on December 18 to combat inflation, strategists warn that renewed intervention might be less effective due to broad dollar strength and expectations of further Federal Reserve rate increases. Additionally, comments from a Cabinet Office representative at the recent BOJ meeting raised market doubts about the pace of future rate hikes.",
-      "summary_zh": "受年末流动性薄弱以及美国对古巴军事打击引发的新一轮美元需求推动，日元兑美元汇率跌至162.78，创下7月以来最弱水平。 SMBC日兴证券高级外汇及利率策略师丸山伦人指出，节假日期间清淡的流动性放大了市场波动和买入美元的行为。 尽管日本央行在12月18日将政策利率上调至1.5%以应对通货膨胀，但策略师警告称，鉴于美元广泛走强以及美联储将继续加息的预期，再次进行干预的效果可能不如7月。 此外，日本内阁府代表在近期日本央行会议上的发言引发了市场对未来加息步伐的疑虑。"
+      "summary": "Strategists say strong demand for US dollars could limit the impact of any new intervention by Japan after the yen fell to 162.78 per dollar. The Japanese yen fell to its weakest level since July on Monday (December 28, 2026), fuelling speculation that Tokyo could intervene again to support the currency despite the Bank of Japan raising interest rates to their highest level since 1995.",
+      "summary_zh": ""
     },
     {
       "date": "2026.12.29",
@@ -221,8 +243,8 @@
       "url": "https://www.globalbankingandfinance.com/dollar-stands-strong-strikes-cuba-lift-safe-haven-demand-yen/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The US dollar reached a 22-month high against the euro, rising 0.36% to 106.76 on the dollar index, as traders awaited the release of Federal Reserve meeting minutes. The Fed is expected to continue raising interest rates amid elevated inflation, following a quarter-point hike earlier in the month with projections of at least another half point of increases in 2027. Meanwhile, US forces launched airstrikes on Cuba, drawing domestic political challenges and international calls for restraint, though Cuba's limited global economic and energy ties pose minimal risk to global energy supplies. The yen traded around 162.71 per dollar, keeping pressure on the Bank of Japan to weigh further rate hikes to counter currency weakness.",
-      "summary_zh": "在交易员等待美联储会议纪要公布之际，美元兑欧元触及22个月新高，美元指数上涨0.36%至106.76。 随着通胀率居高不下，美联储预计将继续加息；此前该行在本月早些时候已加息25个基点，最新预测显示2027年至少还将加息50个基点。 与此同时，美军对古巴发动了空袭，引发了国内政治性质疑和国际社会的克制呼吁，不过古巴有限的全球经济和能源联系对全球能源供应构成的风险极小。 日元兑美元交投于162.71附近，继续给日本央行施加压力，使其不得不权衡进一步加息以应对日元疲软。"
+      "summary": "The US dollar reached a 22-month high against the euro on Tuesday, rising 0.36% to 106.76 as traders awaited minutes from the Federal Reserve's latest meeting. The Fed raised rates by a quarter of a percentage point earlier this month, and new projections indicate at least another half point of increases in 2027. Fed Chairman Kevin Warsh noted that inflation remains too high. Meanwhile, financial markets monitored US military strikes on Cuba launched on Monday, which drew criticism from Democrats and condemnation from China's top diplomat. In Japan, the yen touched a five-month low, prompting expectations of potential intervention, while Bank of Japan policymakers debated the inflationary impact of currency movements. Additionally, the British pound fell to $1.2729, and bitcoin declined 1.50% to $47,894.",
+      "summary_zh": "周二，美元兑欧元汇率触及22个月高位，美元指数上涨0.36%至106.76，交易员正等待美联储最新会议纪要的发布。 美联储在本月早些时候将利率上调了四分之一个百分点，新预测显示2027年至少还会再加息半个百分点。 美联储主席Kevin Warsh表示通胀依然过高。 与此同时，金融市场密切关注美国周一对古巴发动军事打击后的局势，该行动遭到了民主党员的质疑以及中国最高外交官的谴责。 在日本，日元触及五个月低点，引发了外界对日本官员可能再次干预汇市的预期，日本银行 policymakers 在12月的会议上也讨论了日元疲软对通胀的影响。 此外，英镑下跌至$1.2729，比特币下跌1.50%至$47,894。"
     },
     {
       "date": "2026.12.29",
@@ -232,8 +254,8 @@
       "url": "https://www.globalbankingandfinance.com/asia-shares-gain-hopes-cuba-tensions-brief/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Global stocks were mixed on Tuesday as markets absorbed the US military strike on Cuba and weighed potential US restrictions on advanced chip exports to China. US President Donald Trump confirmed the destruction of military facilities in Havana and threatened a heavier attack if Cuba retaliates. European shares were flat, with the STOXX 600 gaining less than 0.1%, while Wall Street indexes declined 0.5% due to rising Treasury yields. The dollar index rose 0.4% to 106.79, and 10-year Treasury yields increased 2 basis points to 5.06%. Gold edged down 0.1% to $3,591 per ounce, while US crude futures rose 0.5% to $80.28 a barrel and Brent rose 0.4% to $90.49 a barrel.",
-      "summary_zh": "全球股市周二涨跌互现，市场消化了美军对古巴的军事打击，并权衡美国对华先进芯片出口限制的潜在影响。 美国总统特朗普证实哈瓦那的军事设施已被摧毁，并威胁称若古巴进行报复将发动更猛烈的攻击。 欧洲股市持平，斯托克600指数涨幅不到0.1%；受国债收益率上升影响，华尔街股指下跌0.5%。 美元指数上涨0.4%至106.79，10年期国债收益率上升2个基点至5.06%。 黄金价格微跌0.1%至每盎司$3,591，美国原油期货上涨0.5%至每桶$80.28，布伦特原油期货上涨0.4%至每桶$90.49。"
+      "summary": "Global stocks were mixed on Tuesday as markets assessed the impact of US military strikes on Cuba and looming restrictions on chip exports to China. US President Donald Trump stated that the military destroyed facilities and weapons in Havana and threatened a more powerful attack if Cuba makes offensive moves. European shares remained relatively flat, with the STOXX 600 index up less than 0.1%, while Wall Street indexes edged lower as rising Treasury yields pushed 10-year notes up 2 basis points to 5.06%. President Trump also stated he would allow a proposed US chip bill curbing China's access to advanced AI chips to become law. In commodities, gold traded down 0.1% at $3,591 an ounce, US crude futures added 0.5% to $80.28 a barrel, and Brent futures rose 0.4% to $90.49 a barrel following tanker strikes in the Strait of Hormuz.",
+      "summary_zh": "周二全球股市涨跌互现，市场正在评估美国对古巴军事打击以及即将对中国实施芯片出口限制的影响。 美国总统唐纳德·特朗普表示，美军已摧毁哈瓦那的军事设施和武器，并威胁称如果古巴采取任何进攻行动，将发动更强有力的袭击。 欧洲股市基本持平，STOXX 600指数上涨不到0.1%，而华尔街股指则小幅走低，国债收益率上升推动10年期国债收益率上涨2个基点至5.06%。 特朗普还表示，他将允许一项限制中国获取先进AI芯片的美国芯片法案签署成为法律。 在大宗商品市场，黄金下跌0.1%至每盎司$3,591，美国原油期货上涨0.5%至每桶$80.28，布伦特原油期货在霍尔木兹海峡发生油轮遇袭事件后上涨0.4%至每桶$90.49。"
     }
   ]
 }
