@@ -1,6 +1,6 @@
 {
-  "state": "ok",
-  "checked_at": "2026-12-31T05:15:32.433533+09:00",
+  "state": "partial",
+  "checked_at": "2026-12-31T05:35:07.243998+09:00",
   "latest_article_at": "2026-12-31T04:24:58+09:00",
   "articles": 21,
   "sections": {
@@ -9,5 +9,5 @@
     "宏观经济与投资 / Macro & Investment": 8
   },
   "shortfalls": {},
-  "translations_missing": 0
+  "translations_missing": 5
 }
