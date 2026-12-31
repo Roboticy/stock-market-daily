@@ -7,82 +7,77 @@
 
 ## 🇺🇸 美国股市 / US Market
 
-- **[2026.12.31] Quartz — Stocks fall for a third day as Nasdaq, S&P 500 and Dow slide**
-  English：Major U. S. stock indexes fell on Wednesday, marking a third consecutive day of declines as investors awaited the release of minutes from the Federal Reserve's December policy meeting. During that meeting, the Fed raised borrowing costs by a quarter of a percentage point to a benchmark range of 4% to 4.25%. Large technology companies such as Nvidia, Meta, Alphabet, Apple, Micron, Qualcomm, and SpaceX experienced declines, whereas cybersecurity stocks and related exchange-traded funds moved higher. U. S. averages remain positioned to finish the year with positive annual gains.
-  中文：总结：美国主要股票指数在周三下跌，标志着连续第三天下跌，因为投资者正等待美联储12月政策会议纪要的发布。 在同月的会议上，该中央银行将借贷成本提高了一个百分点的一个四分之一，使其基准联邦基金目标利率达到4%至4.25%。 大型科技股如英伟达、Meta、字母表、苹果、美光、高通和太空探索技术公司均出现下跌，而网络安全股票及相关交易所交易基金则走高。 主要美国平均指数仍有望以年度正收益结束这一年。
-  📰 [Quartz](https://qz.com/nasdaq-tech-leads-dow-flat-fed-minutes-123026)
+- **[2026.12.31] Livemint — US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off?**
+  English：US markets today: The Magnificent Seven stocks mostly fell on Wednesday, December 30, as investors continued to reduce exposure to US technology shares amid growing concerns over artificial intelligence (AI) investments and their potential returns. Nvidia shares fell 2.5%, while Meta Platforms declined 2.2%. Alphabet dropped 1.2%, and Apple lost 0.9%. Microsoft bucked the trend, gaining 0.2%, even as technology stocks remained under pressure.
+  📰 [Livemint](https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-apple-to-meta-how-magnificent-seven-stocks-reacted-to-wall-streets-latest-selloff-11798683364943.html)
 
-- **[2026.12.31] 24/7 Wall St. — 'We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,' Says Elon Musk. NVIDIA Is Down 26% This Year. Here's What It Means for a 62-Year-Old With $200,000 in NVIDIA**
-  English：SpaceX founder Elon Musk stated on X that over 1.2 million Blackwell chips, including 1 million GB300 units, are operational within SpaceX operations. NVIDIA shares fell 26% year to date to $136.96, influenced by policy risks involving U. S. export controls and higher Treasury yields. Meanwhile, rival chipmakers Advanced Micro Devices, Broadcom, and Taiwan Semiconductor saw share price gains. NVIDIA reported Q3 FY2027 revenue of $115.84 billion and a Q4 revenue outlook of $130 billion, while maintaining uniform pricing and substantial buyback authorizations.
-  中文：总结：太空探索技术公司创始人埃隆·马斯克在X平台上表示，已有超过120万个Blackwell芯片在SpaceX运营中投入使用，其中包括100万个GB300单元。 英伟达股价今年迄今下跌26%，至136.96美元，受到涉及美国出口管制政策风险及较高国债收益率的影响。 与此同时，竞争对手芯片制造商超威半导体、博通和台湾积体电路制造公司的股价均有所上涨。 英伟达公布2027财年第三季度营收为$115.84 billion，第四季度营收展望为$130 billion，同时维持了统一定价和巨额回购授权。
-  📰 [24/7 Wall St.](https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/)
+- **[2026.12.31] Eurasia Business News — Wall Street Falls as Fed Minutes Signal More Rate Hikes**
+  English：By William Collins, consultant in stock markets – Eurasia Business News, December 30, 2026. Article no 3356 Wall Street closed lower for a third straight session on Wednesday, December 30, 2026, after minutes from the Federal Reserve’s December meeting reinforced expectations of more rate hikes next year. The Dow fell 0.98% to 49,962.51, dropping back below 50,000. The S&P 500 lost 0.84% to 7,331.44 and the Nasdaq Composite fell 0.83% to 24,729.82.
+  📰 [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/)
 
-- **[2026.12.31] shattered.io — Tesla Stock at $384.24: FSD 1.74M, 178x 2027 Earnings**
-  English：Tesla shares closed at $384.24 on December 29, 2026, marking a 14.56% decline for the year. The valuation places the stock at approximately 178 times estimated 2027 earnings, supported by metrics including 1.74 million paying FSD subscribers and plans for an Austin Cybercab fleet. Analysts cited an average price target of $407.37, indicating modest upside from the closing price. The company's valuation relies heavily on physical hardware rollout and scaling autonomous software subscriptions.
-  中文：总结：特斯拉股票在2026年12月29日收于$384.24，年内跌幅达14.56%。 该估值使股票处于约178倍2027年预估收益的水平，受到174万名付费FSD订阅用户及奥斯汀Cybercab车队计划等指标的支持。 分析师给出的平均目标价为$407.37，表明较收盘价有小幅上涨空间。 该公司的估值在很大程度上依赖于实体硬件的推出以及自动驾驶软件订阅规模的扩大。
-  📰 [shattered.io](https://shattered.io/tesla-stock-384-24-fsd-1-74-million-subscribers-2027-autonomy-dec-30/)
+- **[2026.12.31] TradingView — Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist**
+  English：Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist Cathie Wood's ARK Invest trimmed 8,682 shares of Tesla TSLA on Dec. 29, worth roughly $3.3 million, in the fund manager's only trade of the session. The sale shaved just 0.52% off its Tesla stake and 0.06% of ETF assets, yet the timing stands out days before Saturday's Q4 delivery report. That slight trim highlights a fascinating tension inside Tesla's business.
+  📰 [TradingView](https://www.tradingview.com/news/gurufocus:adfaeb6eb094b:0-cathie-wood-s-3-3-million-tesla-stock-sale-hides-a-big-twist/)
 
-- **[2026.12.31] Investor's Business Daily — Stock Market Today: Stock Market News And Analysis**
-  English：Major stock indexes remained lower on Wednesday following the release of minutes from the Federal Reserve's latest policy meeting, which indicated that officials anticipate further interest rate hikes in the coming year. Concurrently, cybersecurity stocks surged while SpaceX shares experienced declines.
-  中文：总结：在美联储最新政策会议纪要发布后，主要股指周三继续走低，该纪要显示官员预计未来一年将进一步加息。 与此同时，网络安全股票大幅飙升，而太空探索技术公司的股份则出现下跌。
-  📰 [Investor's Business Daily](https://www.investors.com/news/stock-market-today-stock-market-news/)
+- **[2026.12.31] StockTitan — S&P 500 Falls for a Third Day While Cybersecurity Stocks Rise**
+  English：The S&P 500 closed lower for a third day in a row on Wednesday, while cybersecurity stocks rose again. The index lost 0.84% to 7,331.44 and is now down for December. The Dow Jones Industrial Average and the Nasdaq Composite also fell for a third day. About 86% of the stocks in the S&P 500 closed lower, the Associated Press reported, and so did all 11 funds that divide the index by sector.
+  📰 [StockTitan](https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026)
 
-- **[2026.12.31] 24/7 Wall St. — Nvidia, Micron or Broadcom: Where Would $1,000 Go the Furthest?**
-  English：Nvidia, Micron Technology, and Broadcom concluded 2026 with differing stock performances: Nvidia shares fell 25.81% year to date, Micron rose 125.84%, and Broadcom gained 14.49%. Nvidia reported recent quarterly revenue of $115.84B alongside executive changes, while Micron and Broadcom reported strong quarterly results and raised guidance tied to artificial intelligence demand. Projections and risk factors for each company involve capital expenditures, memory cycle dynamics, customer concentration, and export restrictions.
-  中文：总结：英伟达、美光科技和博通在2026年结束时的股票表现各不相同：英伟达股价今年迄今下跌25.81%，美光上涨125.84%，博通上涨14.49%。 英伟达公布了$115.84B的近期季度营收及高管变动，而美光和博通公布了强劲的季度业绩并上调了与人工智能需求相关的指引。 各公司的预测和风险因素涉及资本支出、存储周期动态、客户集中度以及出口限制。
-  📰 [24/7 Wall St.](https://247wallst.com/investing/2026/12/30/nvidia-micron-or-broadcom-where-would-1000-go-the-furthest/?tpid=1746133&tv=link&tc=in_content)
+- **[2026.12.31] TIKR.com — TSMC Is Up 13% in 2026 Despite a Late-Year Slide. The Chip Stock Correction “Now Looks Complete,” per Mike Wilson**
+  English：Key Takeaways - TSMC stock is up 13% in 2026 but sits 30% below its October high, and it has trailed ASML and Micron after a fall that hit the whole chip group. - Demand hasn’t cracked: November revenue rose 63.5% from a year earlier, and sales for the first 11 months rose 45.3%. - At about 15x forward earnings, below its five-year average of 18x, the stock is priced for a slowdown that TSMC hasn’t reported.
+  📰 [TIKR.com](https://www.tikr.com/blog/tsmc-is-up-13-in-2026-despite-a-late-year-slide-the-chip-stock-correction-now-looks-complete-per-mike-wilson?ref=tikrblog)
 
-- **[2026.12.31] cwibc.co.id — Michael Burry Takes Bullish Position on Broadcom AI Growth**
-  English：Investor Michael Burry disclosed a bullish position in Broadcom on December 23 via Substack, utilizing common stock and long-dated call options to bet on custom artificial intelligence chips. Burry cited the expansion of local AI and rising demand for specialized processors. Broadcom reported annual revenue increasing from $63.89 billion in Fiscal 2025 to $106.53 billion in Fiscal 2026, with fourth-quarter AI semiconductor revenue climbing 245% year-over-year to $22.3 billion. Management projected first-quarter Fiscal 2027 AI semiconductor revenue of $26 billion. Industry sources project custom AI chips to outsell GPUs in 2027, while Mizuho Securities forecast Broadcom's AI revenue could reach $230 billion in Fiscal 2028. Broadcom also maintains co-design partnerships with Alphabet, Meta Platforms, Anthropic, and OpenAI, alongside infrastructure software revenue of $31.6 billion in Fiscal 2026.
-  中文：总结：投资者迈克尔·伯瑞于12月23日在Substack上披露了对博通公司的看涨头寸，持仓包括普通股和长期看涨期权，以押注定制人工智能芯片的需求增长。 博通公布的财务结果显示，其年度收入从2025财年的$63.89 billion增长至2026财年的$106.53 billion，第四季度AI半导体收入同比攀升245%至$22.3 billion。 管理层预计2027财年第一季度AI半导体收入将达到$26 billion。 瑞穗证券预测，博通的AI收入在2028财年可能达到$230 billion。 此外，博通与Alphabet、Meta Platforms、Anthropic和OpenAI建立了合作伙伴关系，其2026财年基础设施软件收入达到$31.6 billion。
-  📰 [cwibc.co.id](https://cwibc.co.id/en/burry-broadcom-ai-growth)
+- **[2026.12.31] TIKR.com — Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?**
+  English：Micron Technology is up 150% in 2026 due to an AI memory shortage that more than tripled its fiscal 2026 revenue to $133.19 billion from $37.38 billion, though the stock remains 43% below its June 25 high. Chairman and CEO Sanjay Mehrotra stated on Dec. 18 that supply does not catch up with demand. The company reported $63.61 billion of revenue at an 86.7% GAAP gross margin for the quarter to Dec. 3 and guided to $68 billion for the current quarter with about 87% gross margin. Data center units drove about two-thirds of last quarter's revenue, while phones and PCs drove about a fifth. Analysts estimate normalized EPS at $180.22 in fiscal 2027. Despite record reports, the stock has faced selling pressure alongside other AI hardware amid reports including a suspended $4.5 billion Taiwan plant, a Bloomberg report, and a 6.2% stock drop on Dec. 18. At the Dec. 28 close, Micron traded at 3.9x forward earnings, with Wells Fargo lowering its price target to $860 from $1,400 while keeping a Hold rating.
+  中文：总结：美光科技在2026年上涨了150%，由于人工智能内存短缺使其2026财年营收从$37.38 billion激增至$133.19 billion以上，但该股票仍比6月25的高点低43%。 董事长兼首席执行官Sanjay Mehrotra在12月18日表示，供应赶不上需求。 该公司公布截至12月3日的季度营收为$63.61 billion，GAAP毛利率为86.7%，并预计当前季度营收为$68 billion，毛利率约为87%。 数据中心部门带来了上一季度约三分之二的收入，手机和PC部门约占五分之一。 分析师预计2027财年正常化每股收益为180.22美元。 尽管业绩创纪录，但该股与其他人工智能硬件一同面临抛售压力，期间伴随台湾45.0亿美元工厂暂停等报道。 截至12月28日收盘，美光的前瞻市盈率为3.9倍，富国银行将其目标价从1400美元下调至860美元并维持持有评级。
+  📰 [TIKR.com](https://www.tikr.com/blog/micron-is-up-150-in-2026-and-its-ceo-doesnt-see-when-supply-catches-up-take-profits-or-buy-more?)
 
-- **[2026.12.30] TIKR.com — TSMC Is Up 13% in 2026 Despite a Late-Year Slide. The Chip Stock Correction “Now Looks Complete,” per Mike Wilson**
-  English：Taiwan Semiconductor Manufacturing stock is up 13% in 2026 despite sitting 30% below its October high. November revenue rose 63.5% from a year earlier, and sales for the first 11 months rose 45.3%, driven by strong demand for high-performance computing, which made up 68% of third-quarter revenue. Morgan Stanley's Mike Wilson stated that the chip stock correction looks complete. TSMC guides 2026 capex to $60 billion to $64 billion, up from $40.9 billion in 2025, and added a $22.6 billion 2-nanometer fab in Texas on December 17 to its $265 billion Arizona commitment. Consensus estimates expect EPS to rise to $23.42 in 2027 and $29.92 in 2028 from $17.50 this year. The company's fourth-quarter results will be reported on January 14.
-  中文：总结：台湾积体电路制造公司股价在2026年上涨了13%，尽管仍比10月份的高点低30%。 在高性能计算需求的强劲驱动下，11月收入较上年同期增长63.5%，前11个月销售额增长45.3%，其中高性能计算占第三季度收入的68%。 摩根士丹利的迈克·威尔逊表示，芯片股的修正看起来已经完成。 台积电预计2026年的资本支出为$60 billion至$64 billion，高于2025年的$40.9 billion，并于12月17日在其亚利桑那州$265 billion承诺的基础上，在德克萨斯州增加了$22.6 billion的2纳米晶圆厂投资。 市场共识预期每股收益将从今年的$17.50上升至2027年的$23.42和2028年的$29.92。 该公司将于1月14日公布第四季度业绩。
-  📰 [TIKR.com](https://www.tikr.com/blog/tsmc-is-up-13-in-2026-despite-a-late-year-slide-the-chip-stock-correction-now-looks-complete-per-mike-wilson?ref=yahoofinance&tlnk=yf-261230-m6f95v36)
+- **[2026.12.31] Beinsure — US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027**
+  English：US equities faced selling pressure on December 30, 2026, with the Dow Jones and S&P 500 declining about 1% and the Nasdaq Composite falling 1.2%. The Dow Jones fell 528.95 points to 49,926.99 in late trading. Semiconductor and technology companies declined, including Nvidia and Meta down about 2% and Micron falling over 1%. SpaceX shares dropped over 3% following reports of unauthorized use of Anthropic's AI models to train its Grok chatbot, leading Anthropic to revoke access and SpaceX to discontinue projects involving hundreds of employees. Federal Reserve December meeting minutes indicated broad support for further monetary tightening in 2027, with policymakers seeing two to three additional rate increases possible as persistent core inflation continues. The 10-year US Treasury yield reached 5.08%. Meanwhile, cybersecurity stocks advanced, with Palo Alto Networks rising 2.90% to $522.45 and CrowdStrike gaining about 4% following attacks targeting government institutions and Google's Gemini AI models.
+  中文：总结：美国股市在2026年12月30日承受卖压，道琼斯指数和标普500指数下跌约1%，纳斯达克综合指数下跌1.2%。 道琼斯指数在尾盘下跌528.95点至49926.99点。 半导体和科技公司走低，其中英伟达和Meta下跌约2%，美光下跌超过1%。 SpaceX股价下跌超过3%，此前有报道称Anthropic发现SpaceX工程师暗中将其专有AI模型用于训练Grok聊天机器人，导致Anthropic撤销访问权限并促使SpaceX终止涉及数百名员工的项目。 美联储12月会议纪要显示，决策者普遍支持在2027年进一步收紧货币政策，认为随着核心通胀持续，可能还会加息两到三次。 10年期美国国债收益率达到5.08%。 同时，网络安全股上涨，帕洛阿尔托网络上涨2.90%至522.45美元，CrowdStrike上涨约4%。
+  📰 [Beinsure](https://beinsure.com/news/us-stock-market-dow-jones-sp500-declined-as-fed-signals-more-rate-hikes/)
 
-- **[2026.12.30] Yahoo Finance — Palo Alto, GE Vernova downgraded: Wall Street's top analyst calls**
-  English：Wall Street research firms announced multiple rating changes and initiations. StoneX downgraded Palo Alto Networks to Hold from Buy and withdrew its price target, pointing to an evolving growth algorithm, capital allocation strategy, and demanding valuation. Maxim downgraded MediciNova to Hold from Buy with no price target after a Phase 2b/3 study for MN-166 in ALS failed to meet its primary endpoint. Huatai Securities downgraded GE Vernova to Sell from Overweight and lowered its price target to $498 from $975 per share, citing tighter permitting and financing constraints that signal the end of the aggressive AI data center capacity buildout phase. Meanwhile, Freedom Broker initiated coverage of Kaiser Aluminum, Century Aluminum, Constellium, SI-Bone, and Shoulder Innovations with Buy ratings.
-  中文：总结：华尔街研究机构公布了多项评级下调和首次覆盖。 StoneX将帕洛阿尔托网络公司的评级从买入下调至持有，并撤回了目标价，理由是其增长算法不断演变、资本配置策略调整以及估值要求日益苛刻。 Maxim在MN-166用于肌萎缩侧索硬化的2b/3期研究未能达到主要终点后，将美迪诺ova的评级从买入下调至持有，且未设目标价。 华泰证券将GE Vernova的评级从增持下调至卖出，并将目标价从每股$975下调至$498，理由是更严格的审批和融资限制表明激进的AI数据中心产能建设阶段正在走向结束。 同时，Freedom Broker对Kaiser Aluminum、Century Aluminum、Constellium、SI-Bone和Shoulder Innovations启动了覆盖并给予买入评级。
-  📰 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/spacex-initiated-lululemon-downgraded-wall-133354953.html)
+- **[2026.12.31] Yahoo Finance — Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?**
+  English：Micron Technology shares closed at $712.35 on December 29, about 41% below their June 25 record close of $1,213.56, despite reporting record quarterly revenue and earnings per share in December. Investor Hamid Shojaee argued on December 28 that even if Micron's 2027 profits drop 50% to $100 billion from expected levels, the memory chipmaker would still out-earn Broadcom. Wall Street expects Micron's normalized EPS to increase about 139% from $75.52 in fiscal 2026 to $180.22 in fiscal 2027, before reaching $205.74 in fiscal 2028. Using Micron's latest non-GAAP diluted share count of 1.15 billion, the 2027 estimate implies about $207 billion in annual normalized earnings, meaning a 50% drop still yields roughly $104 billion. Broadcom generated $45.5 billion in GAAP net income in fiscal 2026, and analysts expect adjusted EPS to rise 69% from $11.72 in fiscal 2026 to $19.75 in fiscal 2027, implying about $97 billion in annual earnings using its 4.93 billion diluted share count. AMD's estimated 2027 normalized EPS implies annual earnings of about $29 billion.
+  中文：总结：美光科技股价在2025年12月29日收于712.35美元，比6月25日创下的1213.56美元最高收盘价低约41%，尽管该公司在12月公布了创纪录的季度营收和每股收益。 投资者Hamid Shojaee在12月28日提出，即使美光2027年的利润从预期水平下降50%至1000亿美元，这家内存芯片制造商的盈利仍然会超过博通。 华尔街预计美光的正常化每股收益将从2026财年的75.52美元增长约139%，达到2027财年的180.22美元，随后在2028财年达到205.74美元。 使用美光最新的1.15亿非GAAP摊薄股数计算，2027年的估计意味着约2070亿美元的年度正常化收益，这意味着即使下降50%仍可产生约1040亿美元。 博通在2026财年产生455亿美元的GAAP净利润，分析师预计其调整后每股收益将从2026财年的11.72美元增长69%至2027财年的19.75美元，使用其4.93亿摊薄股数计算意味着年收益约为970亿美元。 AMD估计的2027年正常化每股收益意味着年收益约为290亿美元。
+  📰 [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/even-micron-2027-profits-down-201553078.html)
 
-- **[2026.12.31] 行情快照 / Quote · S&P 500 — 标普500下跌0.90%**
-  Quote: S&P 500 stood at 7,327.05 as of 2026.12.31 05:36 JST, 0.90% lower than the previous close.
-  行情中文：截至 2026.12.31 05:36 JST，标普500较前收盘下跌0.90%。
+- **[2026.12.31] 行情快照 / Quote · S&P 500 — 标普500下跌0.84%**
+  Quote: S&P 500 stood at 7,331.44 as of 2026.12.31 06:31 JST, 0.84% lower than the previous close.
+  行情中文：截至 2026.12.31 06:31 JST，标普500较前收盘下跌0.84%。
   📰 [Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC)
 
-- **[2026.12.31] 行情快照 / Quote · Nasdaq Composite — 纳斯达克综合指数下跌0.97%**
-  Quote: Nasdaq Composite stood at 24,694.82 as of 2026.12.31 05:36 JST, 0.97% lower than the previous close.
-  行情中文：截至 2026.12.31 05:36 JST，纳斯达克综合指数较前收盘下跌0.97%。
+- **[2026.12.31] 行情快照 / Quote · Nasdaq Composite — 纳斯达克综合指数下跌0.83%**
+  Quote: Nasdaq Composite stood at 24,729.82 as of 2026.12.31 07:15 JST, 0.83% lower than the previous close.
+  行情中文：截至 2026.12.31 07:15 JST，纳斯达克综合指数较前收盘下跌0.83%。
   📰 [Yahoo Finance](https://finance.yahoo.com/quote/%5EIXIC)
 
 ## 🇯🇵 日本株式市場 / Japan Market
 
-- **[2026.12.31] ダイヤモンド・オンライン — 【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ 株価下落で割安になったフィジカルAIの本命株｢ファナック｣、ゲーム事業が好調な｢ソニーグループ｣に注目！**
-  日本語：ダイヤモンド・ザイ2027年2月号の大特集では、アナリストが投資判断を買いとしているおすすめ大型大型株としてソニーグループとファナックの2銘柄を紹介している。 ソニーグループの2027年3月期上期営業利益は43％増の初の1兆円超えとなり、ゲーム事業やネットワークが増益を牽引、9月のアクティブユーザー数は1億2700万人を記録した。 ファナックは工作機械用制御システムや産業用ロボットの国内トップであり、エヌビディアなどとフィジカルAI分野で協業している。 7～9月期の営業利益は45％増となり、受注高も過去最高を更新して通期計画を再度上方修正したものの、AI関連株の下落に引きずられて株価は大きく下落している。
-  中文：总结：钻石Zai 2027年2月号的大型专题报道中，介绍了被分析师给出“买入”投资评级的两只推荐大型股：索尼集团和发那科。 索尼集团截至2027年3月财年上半年的营业利润增长43%，首次超过1万亿日元，游戏与网络业务推动了利润增长，9月份的活跃用户数达到1.27亿人。 发那科是日本机床控制系统和工业机器人的龙头企业，与英伟达等公司在具身智能领域开展合作。 其7至9月季度的营业利润增长45%，订单额创下历史新高，并再次上调了全年业绩预期，但由于受AI相关股票下跌的拖累，股价大幅下跌。
-  📰 [ダイヤモンド・オンライン](https://diamond.jp/zai/articles/-/1077318)
+- **[2026.12.31] note — 「織り込み済み」で片づける前に。決算と需給から2027年の日本株を考える10冊｜日本個別株デューデリジェンスセンター**
+  日本語：日本個別株デューデリジェンスセンターは、Kindle本10冊を通じて投資の考え方を解説している。 食品工場に包装機械を納める架空の会社「A社」の1年間の株価の動きや決算資料を例に挙げ、受注残や納入完了の確認、保守契約の有無、市場全体の動きや指数、季節性、需給を読み解く重要性を説いている。 また、投資用語の「織り込み済み」の解釈や、予想PERの計算、TOPIXと持ち株の値動きの比較、空売りにおける売買の背景などをそれぞれの著書で解説している。
+  中文：总结：日本个股尽职调查中心通过10本Kindle电子书解说了投资思维。 文章以向食品工厂交付包装机械的虚拟公司“A社”为期一年的股价走势与财报资料为例，阐述了弄清订单余额、确认交付完成、了解是否有维护合同、分析市场整体走势、指数、季节性及供求关系的重要性。 此外，文章还介绍了各书对投资术语“已计入预期”的解释、预期市盈率的计算、东证股价指数与持股涨跌幅的比较，以及做空交易中买卖背景的剖析。
+  📰 [note](https://note.com/tatsuya_sabato/n/n885047194756)
 
-- **[2026.12.31] LIMO | くらしとお金の経済メディア — ソフトバンク（9434）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト**
-  日本語：証券コード9434東証プライムのソフトバンクに関する業績・財務情報が掲載されている。 前日終値は258.1円で、5.9円（2.34%）高。 期の途中に株式分割・併合があった年や国際会計基準・米国会計基準の会社における税引前利益の表示、有利子負債の算出方法、有価証券報告書の提出前の期の値、会社予想に関する注意事項などが記載されている。 本情報は金融庁EDINETに提出された有価証券報告書等の公開データを基にEDINET DBが構造化したものであり、特定の有価証券の取引を推奨・勧誘するものではない。 データの正確性には注意が払われているが、重要な判断の際はEDINET原本や企業IR資料の確認が求められる。 カボシア株式会社が提供する独立したサードパーティサービスである。
-  中文：总结：本文介绍了证券代码9434东证主板软银的业绩与财务信息。 前一日收盘价为258.1日元，上涨5.9日元（+2.34%）。 内容涵盖了期内发生股份分割或合并年份的处理、国际会计准则与美国会计准则公司税前利润的显示方式、有息负债的计算、有価証券报告书提交前的数值规则以及公司预测的注意事项。 相关数据基于金融庁EDINET提交的公开数据，由EDINET DB提取并结构化，并不构成对特定有价证券买卖或其他交易的推荐或劝诱。 重要判断时应核实EDINET原本或企业IR资料，该服务由Kaboshia株式会社独立提供。
-  📰 [LIMO | くらしとお金の経済メディア](https://finance.limo.media/stocks/9434/financials)
+- **[2026.12.31] 東洋経済オンライン — 四季報お年玉銘柄ランキング①｢来期増益幅＆来期増益率｣半導体関連や自動車が拡大､ファンド関連が好調**
+  日本語：相場格言のとおり、未年の2027年は投資家が辛抱を強いられる年になると予想されている。 アメリカでは1月に上下両院議会が民主党主導に変わり、多くの州で民主党系知事が就任する。 データセンター（DC）規制の強化やAIブームへの影響が懸念されており、足元では資金調達難からDC建設を延期・一時停止する動きが広がっている。 DC関連企業の資金提供者である米半導体大手エヌビディアは、対中輸出規制違反をめぐる調査などで揺れており、金融引き締め観測も強まっている。
+  中文：总结：正如股市格言所言，未年2027年预计将是投资者被迫忍耐的一年。 在美国，1月份参众两院将转由民主党主导，许多州也将迎来民主党籍州长的上任。 市场担忧数据中心监管的加强以及对人工智能热潮的影响，目前由于资金筹措困难，延期或暂停数据中心建设的动向正在蔓延。 作为数据中心相关企业资金提供方的美国半导体巨头英伟达，正因涉嫌违反输华管制等调查而受到动摇，货币紧缩的预期也在不断增强。
+  📰 [東洋経済オンライン](https://toyokeizai.net/articles/-/967839?display=b)
 
-- **[2026.12.30] 東京新聞 — ホルムズ海峡、AI、利上げ…株式市場は乱高下の2026年 日経平均は3年連続で年末の最高値を更新**
-  日本語：東京株式市場は30日に2026年の最終取引日となる大納会を迎え、日経平均株価の終値は年末として3年連続で最高値を更新する6万060円46銭を付けた。 2025年末比で1万720円98銭高、約20％の上昇となった。 前半は米国のイラン攻撃による中東情勢の悪化やホルムズ海峡封鎖による原油高騰が重荷となったが、旺盛なAI需要を背景に半導体関連銘柄が急上昇し、6月下旬には終値で史上初の7万2000円台に達した。 しかし、その後は物価上昇に伴う利上げの必要性や11月の米半導体大手エヌビディアを巡る問題をきっかけとしたAI関連の期待後退により、株価は急落した。
-  中文：总结：东京股市于30日迎来2026年最后一个交易日大纳会，日经平均指数收盘报60604.60日元，连续三年刷新年末最高纪录。 比2025年年末上涨10720.98日元，涨幅约20%。 上半年受美国袭击伊朗导致的中东局势恶化及霍尔木兹海峡封锁引起的油价飙升影响，但由于强劲的AI需求支撑半导体相关股票急升，6月下旬收盘价历史上首次达到72000点大关。 然而，随后因物价上涨引发加息需求以及11月围绕美国半导体巨头英伟达等问题导致AI相关预期后退，股价出现急剧下跌。
-  📰 [東京新聞](https://www.tokyo-np.co.jp/article/538335)
+- **[2026.12.31] 日本経済新聞 — 核融合・日揮HDのCTO・ソニーAI インタビュー厳選10本**
+  日本語：NIKKEI Tech Foresightは2026年に100本近いインタビュー記事を掲載し、企業のCTOやテクノロジーリーダーの言葉を取り上げてきた。 核融合発電を目指す京都フュージョニアリングの小西哲之CEOは、日本政府が2030年代の発電実証を目指し40年度までに官民で累計3兆1000億円を投じる方針に触れた。 浜松ホトニクス社長の丸野正氏は事業部ごとの独立採算制から全体最適への組織改革を語り、日揮HDの水口能宏氏はオイル&ガス依存からの脱却と脱炭素領域の技術開発を説明した。 TOTOは半導体製造装置向け事業の利益が住宅設備向けを超え好調であり、SUMCOの龍田次郎社長はAI特需が3〜5年は続くと見込みつつ新工場建設を延期し既存工場を高度化する方針を示した。 三菱電機、ローム、東芝はパワー半導体事業の統合に向け協議を進めており、Letaraはハイブリッドロケットの開発を進めている。 信州大学の堂免一成氏らは人工光合成の実証に取り組んでおり、JR東海はリニア中央新幹線の開業に向け維持コスト削減や保守の省力化を検討し静岡県と水問題で合意した。 ソニーAIは卓球ロボット「Ace」がプロ選手に勝った成果を紹介している。
+  中文：总结：《日经科技前瞻》在2026年刊登了近100篇访谈报道，聚焦企业首席技术官及科技领袖的言论。 旨在实现核融合发电的京都Fuoreering公司CEO小西哲之提及，日本政府计划在2030年代实现发电验证，并在2040年度前由官民累计投入3.1万亿日元。 滨松光子社長丸野正讲述了从各事业部独立核算制向整体优化转变的组织改革，日挥控股的水口能宏则说明了摆脱对石油与天然气依赖及脱碳领域的技术开发。 东陶面向半导体制造设备业务的利润超过了住宅设备业务且表现强劲，SUMCO社长龙田次郎表示人工智能特需将持续3至5年，同时采取了延期建设新工厂、升级现有工厂的方针。 三菱电机、罗姆和东芝正就功率半导体业务的整合进行协商，Letara正在推进混合动力火箭的开发。 信州大学的堂免一成等人致力于人工光合成的验证，东海铁路公司为推进中央新干线磁悬浮开业而探讨降低维护成本与精简保养，并就水问题与静冈县达成协议。 索尼AI则介绍了乒乓球机器人“Ace”战胜职业选手的事迹。
+  📰 [日本経済新聞](https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC251NJ0V21C26A2000000)
 
 - **[2026.12.30] Yahoo!ファイナンス — 【アナリスト評価】日本ペイントＨ、レーティング強気に引上げ、目標株価1,850円に引上げ（米系大手証券）(アイフィス株予報)**
-  日本語：米系大手証券は12月29日、日本ペイントホールディングスのレーティングを中立から強気に引き上げ、目標株価を1350円から1850円に引き上げた。 前日12月28日時点のレーティングコンセンサスはアナリスト数9人で「やや強気」の水準であり、目標株価コンセンサスは1531円であった。
-  中文：总结：美系大型券商于12月29日将日本涂料控股的评级从中立上调至强劲，并将目标价从1350日元上调至1850日元。 截至前一日12月28日，评级共识为9位分析师给出的“偏强”，目标价共识为1531日元。
+  日本語：米系大手証券は12月29日、日本ペイントホールディングスのレーティングを中立から強気に引き上げた。 同時に、目標株価を1,350円から1,850円に引き上げた。 前日12月28日時点のレーティングコンセンサスは4で「やや強気」の水準であり、目標株価コンセンサスは1,531円となっていた。 アナリスト数はいずれも9人である。
+  中文：总结：某大型美资券商于12月29日将日本涂料控股的评级从“中立”上调至“强劲”。 同时，目标股价从1350日元上调至1850日元。 截至前一日即12月28日，评级共识为4，处于“偏向强劲”的水平，目标股价共识则为1531日元。 两项数据的分析师人数均为9人。
   📰 [Yahoo!ファイナンス](https://finance.yahoo.co.jp/news/detail/ff0db1cc3fd48a603edc3d29dc475a8c27969fa7)
 
-- **[2026.12.30] 日本経済新聞 — 東証後場寄り 日経平均は堅調 トヨタが午後一段高**
-  日本語：30日後場寄り付きの東京株式市場で日経平均株価は堅調に推移し、前日から200円ほど高い6万0900円台となった。 トヨタやホンダが後場に一段高となり、出遅れ銘柄への買いが日経平均を支えたが、AI・半導体関連株には売りが優勢で上値を抑えた。 市場では戻り待ちや利益確定の売りが出ているとの声もあった。 東証プライムの立会外バスケット取引は約211億円成立し、12時45分現在の売買代金は概算で2兆9722億円、売買高は9億3890万株だった。 個別ではリクルート、コナミG、KDDIが高く、東エレク、アドテスト、ファナックが下落した。
-  中文：总结：30日午盘开盘后东京股市日经平均指数表现坚挺，较前一日上涨约200日元，在60900日元区间运行。 丰田和本田在午盘进一步走高，对落后个股的买盘支撑了日经指数，但AI及半导体相关股票卖盘占优限制了涨幅。 市场上有声音称出现了等待反弹及获利回吐的卖盘。 东证主板场外篮子交易成交约211亿日元，截至12点45分，东证主板成交额估算为2万9722亿日元，成交量为9亿3890万股。 个股方面，Recruit、科乐美集团、KDDI表现走高，而东京电子、爱德万测试、发那科则出现下跌。
-  📰 [日本経済新聞](https://www.nikkei.com/article/DGXZQOFL300YB0Q6A231C2000000/)
+- **[2026.12.31] LIMO | くらしとお金の経済メディア — ソフトバンク（9434）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト**
+  日本語：ソフトバンクの株式情報および財務データについて記載されている。 前日終値は258.1円で、5.9円プラスの2.34%上昇となっている。 会社予想や財務、キャッシュフローに関する数値が含まれており、1株利益や1株配当などはその後の株式分割や株式併合を反映した現在の株数の基準で表示されている。 情報は金融庁EDINETに提出された有価証券報告書等の公開データを基に作成されており、投資に関する判断は自己責任で行うよう注記されている。
+  中文：总结：文章记述了软银的股票信息及财务数据。 前一个交易日收盘价为258.1日元，上涨5.9日元，涨幅为2.34%。 其中包含公司预期、财务及现金流相关数值，每股收益及每股分红等均以反映了后续股份拆细或并股影响的当前股份数为准进行显示。 相关信息基于向金融厅EDINET提交的有价证券报告等公开数据制作，并附有投资判断应由本人自行负责的提示。
+  📰 [LIMO | くらしとお金の経済メディア](https://finance.limo.media/stocks/9434/financials)
 
 - **[2026.12.30] 行情快照 / Quote · Nikkei 225 — 日经225上涨0.50%**
   行情日本語：日经225（Nikkei 225）は2026.12.30 15:45 JST時点で61,060.46となり、前日終値比で0.50%上昇しています。
@@ -96,44 +91,40 @@
 
 ## 🌍 宏观经济与投资 / Macro & Investment
 
-- **[2026.12.31] Eurasia Business News — Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades**
-  English：Major U. S. stock indexes fell modestly in thin holiday trading on Wednesday, December 30, 2026, with the Dow shedding about 200 points as investors awaited the Federal Reserve's December meeting minutes. The Dow closed the previous day at 50,455.94, the S&P 500 at 7,393.40, and the Nasdaq at 24,936.33. Treasury yields stayed steady, with the 2-year at 4.85% and the 10-year at 5.06%. Inflation pressures persisted as core PCE rose 3.4% in November and headline PCE hit 3.8%. Brent crude fell 1.6% to $87.90 a barrel and WTI fell 1.2% to below $78, despite Houthi attacks on Saudi energy infrastructure, as oversupply concerns weighed on the market. Spot gold dropped to a five-week low at $3,528.40 and silver neared $40 an ounce. Meanwhile, cryptocurrencies steadied, with Bitcoin trading around $48,600 to $48,700.
-  中文：总结：2026年12月30日周三，美国主要股指在清淡的假日交易中适度下跌，道指下跌约200点，投资者正等待美联储12月会议纪要。 此前一天道指收于50,455.94点，标普500指数收于7,393.40点，纳斯达克指数收于24,936.33点。 国债收益率保持稳定，2年期国债收益率为4.85%，10年期国债收益率为5.06%。 通胀压力持续，11月核心PCE上涨3.4%，整体PCE达到3.8%。 尽管胡塞武装袭击了沙特能源基础设施，但由于市场对供应过剩的担忧，布伦特原油期货下跌1.6%至每桶87.90美元，WTI原油下跌1.2%至78美元以下。 现货黄金跌至五周新低3,528.40美元，白银接近每盎司40美元。 同时，加密货币趋于稳定，比特币交易价格在48,600美元至48,700美元左右。
-  📰 [Eurasia Business News](https://eurasiabusinessnews.com/2026/12/30/stock-market-today-december-30-2026-wall-street-slips-ahead-of-fed-minutes-as-santa-rally-fades/)
+- **[2026.12.31] BigGo Finance — NY Gold Futures Fall for Third Straight Session to $3,532; Cuba Airstrike Concerns Fuel Prolonged Inflation Expectations, Annual Drop of 18% Projected**
+  English：NY Gold Futures Fall for Third Straight Session to $3,532; Cuba Airstrike Concerns Fuel Prolonged Inflation Expectations, Annual Drop of 18% Projected On December 30, gold futures for February delivery on the New York Mercantile Exchange's COMEX division fell for a third consecutive session, ending regular trading at $3,532.37, down $31.83 (0.89%) from the previous session.
+  📰 [BigGo Finance](https://finance.biggo.com/news/80951023-ebd4-4686-8f30-e4c8f586bffd)
 
-- **[2026.12.30] BigGo Finance — Fed Minutes Preview: U.S. Stock Futures Rise, Yen Jumps to 162, S&P 500 Sees Death Cross**
-  English：Fed Minutes Preview: U. S. Stock Futures Rise, Yen Jumps to 162, S&P 500 Sees Death Cross On the second-to-last trading day of 2026, global financial markets showed divergent moves ahead of the release of the Federal Reserve's December meeting minutes. U. S. stock index futures rose, with Nasdaq 100 futures up 0.3%, S&P 500 futures up 0.18%, and Dow futures up 0.06%; Europe's Stoxx 600 index broke the closing record set on Nov.
-  📰 [BigGo Finance](https://finance.biggo.com/news/fb0b4cee-cf57-44b6-90f3-53e75a75ee75)
+- **[2026.12.31] TradingView — US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build**
+  English：US Stock Market Santa Rally Hopes Struggle Ahead Of Fed Minutes – Bitcoin Tracks First Gain In 5 Sessions, Oil Falls On High Inventory Build - Spot gold edged 0.4% higher to $3,553.79 per ounce, tracking a first gain in three sessions. - West Texas Intermediate crude contracts expiring in February 2027 were down 2.7% at around $76.82 per barrel. - The 30-year Treasury yield remained above the 5% mark.
+  📰 [TradingView](https://www.tradingview.com/news/stocktwits:13f62d839094b:0-us-stock-market-santa-rally-hopes-struggle-ahead-of-fed-minutes-bitcoin-tracks-first-gain-in-5-sessions-oil-falls-on-high-inventory-build/)
 
 - **[2026.12.30] jiji press — Falls in Yen, Japanese Bond Prices May Accelerate in 2027**
   English：Tokyo, Dec. 30 (Jiji Press)–The yen and Japanese government bonds were hit by selling in 2026, despite repeated yen-buying market interventions by Japanese authorities and interest rate hikes by the Bank of Japan, and the situation shows no signs of improvement for 2027. In fact, falls in the Japanese currency and bond prices may accelerate in 2027, market sources warned.
   📰 [jiji press](https://jen.jiji.com/business/markets/2026123000721/)
 
-- **[2026.12.30] PrimeXBT — Oil falls more than 2% as US inventory rise outweighs Houthi strikes**
-  English：China is expected to raise diesel exports by at least 40% in January from December, while gasoline shipments are set… Oil prices fell more than 2% on Wednesday, largely on an unexpected rise in US crude inventories. The drop came despite fresh Houthi strikes in Saudi Arabia and a US attack on Cuba. West Texas Intermediate futures lost $1.80, or 2.3%, to $77.13 a barrel by 0956 GMT on Wednesday.
-  📰 [PrimeXBT](https://primexbt.com/news/oil-falls-more-than-2-as-us-inventory-rise-outweighs-houthi-strikes/)
-
 - **[2026.12.30] BigGo Finance — Yen Rebounds for First Time in Three Sessions to Mid-162 Range as Intervention Caution and U.S.-Japan Rate Gap Pull in Opposite Directions**
   English：Yen Rebounds for First Time in Three Sessions to Mid-162 Range as Intervention Caution and U. S. -Japan Rate Gap Pull in Opposite Directions In the Tokyo foreign exchange market on the 30th, the yen rebounded for the first time in three sessions. As of 5 p. m. , it was trading at 162.44-46 yen per dollar, 24 sen stronger against the dollar than at the same time the previous day.
   📰 [BigGo Finance](https://finance.biggo.com/news/7741b30e-49e1-436d-bfd4-d0e6362b89cf)
 
-- **[2026.12.30] www.tmgm.com — Silver Price Forecast: XAG/USD hovers around $41.00 amid hawkish Fed bets**
-  English：Growing expectations that the Federal Reserve (Fed) will raise interest rates further next year could put additional pressure on Silver. During Wednesday's Asian session, the Silver price (XAG/USD) is holding near $41.20 per troy ounce, moving sideways following two days of declines. CME FedWatch puts the probability of a further 25-basis-point rise in January at roughly 83.8%, with about a 62.1% chance of another increase in March.
-  📰 [www.tmgm.com](https://www.tmgm.com/en-eu/analysis/market-news/article/silver-price-forecast-xag-usd-hovers-around-4100-amid-hawkish-fed-bets-202612300233)
+- **[2026.12.31] TradingView — Dollar Edges Higher with T-Note Yields**
+  English：The dollar index DXY climbed to a new 1.75-year high, supported by higher T-note yields and central bank divergence. Japanese government bond yields remained well below T-note yields, widening the dollar-yen interest-rate differential. The dollar pared gains after the US December MNI Chicago PMI fell -3.5 to a 4-month low of 53.9 and WTI crude oil slid -2% to a 2-week low. Markets priced in an 85% chance of a +25 bp rate hike at the January 26-27 FOMC meeting. The yen rose as lower crude oil prices supported energy-importing Japan and US-Japanese FX intervention threats persisted. Precious metals declined to 5-week lows due to the strong dollar and global bond yields, though lower crude oil prices and a weaker-than-expected Spain December CPI report limited losses. World Gold Council data showed Q3 global central bank gold purchases reached 321,000 MT, and China's PBOC reserves rose by 640,000 ounces to 78.94 million troy ounces in November.
+  中文：总结：美元指数DXY攀升至1.75年来的新高，主要受到美国国债收益率走高以及央行货币政策走向分歧的支撑。 日本政府债券收益率远低于美债收益率，扩大了美元兑日元的利率差。 由于美国12月MNI芝加哥采购经理人指数跌至53.9的4个月低位，且WTI原油价格下跌-2%至2周低点，美元自日内高点回落。 市场目前预计1月26至27日FOMC会议加息+25个基点的概率为85%。 受原油价格下跌支持能源进口及美日联合干预汇市预期影响，日元有所走强。 贵金属价格跌至5周低点，但原油下跌和西班牙12月CPI弱于预期限制了跌幅。 世界黄金协会数据显示第三季度全球央行黄金净购买量达到321,000 MT，中国PBOC在11月将黄金储备增加640,000盎司至78.94 million troy ounces。
+  📰 [TradingView](https://www.tradingview.com/news/barchart:0662e0bb6094b:0-dollar-edges-higher-with-t-note-yields/)
 
-- **[2026.12.30] investingLive — investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble**
-  English：On December 29, US stocks ended lower, led by declines in the Nasdaq composite, while the 10-year yield extended above 5% to reach 5.0683%. Gold, silver, and Bitcoin tumbled, and crude oil fell for a fourth consecutive session. The US dollar moved mostly higher against major currencies, except for the Japanese yen. In European trading, major indices closed mostly higher. Meanwhile, the October S&P Cotality Case-Shiller home price report showed national home prices rose 1.9% year-over-year, marking a continued slowdown in appreciation.
-  中文：总结：12月29日，美国股市收低，纳斯达克综合指数领跌，10年期美债收益率升至5%以上，报5.0683%。 黄金、白银和比特币大跌，原油价格连续第四个交易日下跌。 美元兑多数主要货币走强，但兑日元基本持平。 欧洲股市主要股指收盘大多上涨。 同时，标普科塔利凯斯席勒10月房价报告显示，全国房价同比上涨1.9%，涨幅继续放缓。
-  📰 [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/)
+- **[2026.12.30] BigGo Finance — Fed Minutes Preview: U.S. Stock Futures Rise, Yen Jumps to 162, S&P 500 Sees Death Cross**
+  English：On the second-to-last trading day of 2026, U. S. stock index futures rose, Nasdaq 100 futures increased 0.3%, S&P 500 futures rose 0.18%, and Dow futures gained 0.06%. Europe's Stoxx 600 index rose 0.3%. The yen strengthened 0.4% intraday to ¥162.05 per dollar, and the 10-year U. S. Treasury yield remained around 5.07%. Spot gold rose 0.6% to $3,565.39 an ounce, Brent crude fell 0.7% below $89 a barrel, and WTI crude declined 0.9% to $78.22 a barrel. In the Asia-Pacific, the Nikkei 225 closed up 0.5% at 61,060.46, the Topix rose 0.6% to 3,981.45, and the KOSPI fell 1.16% to 5,177.80. Google stated hackers breached a cloud environment and stole its Gemini AI model code. Tech CEOs including OpenAI, Anthropic, Alphabet, Meta, and SpaceX are scheduled to testify before a U. S. House committee on Feb. 9. Oracle arranged to borrow up to $15.7 billion from Broadcom to buy data center chips for OpenAI. Zaheer Anwari warned further rate hikes could pressure stocks, while Molly Brooks warned of U. S. Treasury yield volatility in 2027.
+  中文：总结：在2026年倒数第二个交易日，美国股指期货上涨，纳斯达克100指数期货上涨0.3%，标普500指数期货上涨0.18%，道指期货上涨0.06%。 欧洲斯托克600指数上涨0.3%。 日元盘中一度走强0.4%至每美元¥162.05，10年期美债收益率维持在5.07%附近。 现货黄金上涨0.6%至每盎司$3,565.39，布伦特原油下跌0.7%至每桶$89以下，WTI原油下跌0.9%至每桶$78.22。 亚太市场方面，日经225指数收盘上涨0.5%至61,060.46，东证指数上涨0.6%至3,981.45，韩国综合股价指数下跌1.16%至5,177.80。 谷歌表示黑客入侵了云端测试环境并窃取了Gemini AI模型代码。 OpenAI、Anthropic、Alphabet、Meta和SpaceX等科技公司CEO将于2月9日出席美国众议院委员会听证会。 甲骨文已安排向博通借款高达$15.7 billion以采购OpenAI的数据中心芯片。 Zaheer Anwari警告进一步加息将施压股市，Molly Brooks则警告2027年美债收益率将出现波动。
+  📰 [BigGo Finance](https://finance.biggo.com/news/fb0b4cee-cf57-44b6-90f3-53e75a75ee75)
 
-- **[2026.12.30] Global Banking & Finance Review — US Dollar Near 22-Month High Ahead of Fed Minutes as Yen Firms**
-  English：On December 30 in thin holiday trade, the US dollar hovered near a 22-month high and headed for its biggest annual gain in over a decade ahead of Federal Reserve minutes. The dollar index rose 0.13% to 106.92. The euro traded down 0.17% at $1.060. Benchmark 10-year Treasury yields ticked higher to 5.076%. The Japanese yen firmed 0.152% to 162.505 per dollar, pulling away from a five-month low, while the Australian dollar fell 0.18% to $0.648 and the New Zealand dollar lost 0.1% to $0.53570. China's offshore yuan strengthened to 6.66 per dollar after the People's Bank of China set a firmer official midpoint.
-  中文：总结：12月30日，在假日清淡的交易中，在美联储会议纪要公布前，美元徘徊在22个月高位附近，并有望创下十多年来最大年度涨幅。 美元指数上涨0.13%至106.92。 欧元下跌0.17%至$1.060。 基准10年期美债收益率小幅升至5.076%。 日元兑美元上涨0.152%至162.505，从五个月低点回升；澳大利亚元下跌0.18%至$0.648；新西兰元下跌0.1%至$0.53570。 在中国人民银行将官方中间价设得更强后，中国离岸人民币兑美元走强至6.66。
-  📰 [Global Banking & Finance Review](https://www.globalbankingandfinance.com/dollar-perched-near-22-month-high-ahead-fed-minutes/)
+- **[2026.12.30] CEO Economy — Dollar nears 22-month high as traders brace for Fed minutes on 2027 rate path**
+  English：The dollar held near a 22-month high on Wednesday, with the dollar index rising 0.1% to 106.89 and tracking for nearly 9% annual gains, on pace for its biggest annual gain in over a decade. Traders awaited the release of minutes from the Federal Reserve's December 8-9 meeting, where the central bank raised its target range to 4.00%-4.25%. Dot-plot projections from that meeting showed a median expectation of two more quarter-point rate increases in 2027. Economies. com reported the dollar approached its highest levels in 22 months due to growing expectations of additional US monetary tightening in 2027. Reports regarding the yen diverged, with one Reuters dispatch via AOL describing the yen near five-month lows and another via NewsBreak reporting it firmed in thin trading.
+  中文：总结：周三美元维持在接近22个月高点的水平，美元指数上涨0.1%至106.89，全年有望录得近9%的涨幅，并创下十多年来最大年度涨幅。 交易员正等待美联储12月8日至9日会议纪要的发布，此前美联储在该次会议上将目标区间上调至4.00%-4.25%。 该会议的点阵图预测显示，官员们对2027年的进一步加息次数存在分歧，中值预期为再进行两次四分之一个百分点的加息。 Economies. com报道称，由于对2027年美国进一步收紧货币政策的预期不断增强，美元逼近22个月高点。 关于日元的市场报道出现分歧，路透社通过AOL发布的一篇报道称日元接近5个月低点，而通过NewsBreak发布的另一篇报道则称日元在清淡交易中走强。
+  📰 [CEO Economy](https://ceoeconomy.com/article/dollar-nears-22-month-high-as-traders-brace-for-fed-minutes-on-2027-ra)
 
-- **[2026.12.31] 行情快照 / Quote · USD/JPY — 美元兑日元下跌0.20%**
-  Quote: USD/JPY stood at 162.36 as of 2026.12.31 05:36 JST, 0.20% lower than the previous close.
-  行情中文：截至 2026.12.31 05:36 JST，美元兑日元较前收盘下跌0.20%。
+- **[2026.12.31] 行情快照 / Quote · USD/JPY — 美元兑日元下跌0.03%**
+  Quote: USD/JPY stood at 162.34 as of 2026.12.31 12:29 JST, 0.03% lower than the previous close.
+  行情中文：截至 2026.12.31 12:29 JST，美元兑日元较前收盘下跌0.03%。
   📰 [Yahoo Finance](https://finance.yahoo.com/quote/JPY%3DX)
 
 - **[2026.12.31] 行情快照 / Quote · US 10Y Yield — 美国10年期国债收益率下跌0.16%**
