@@ -1,118 +1,162 @@
 {
   "kind": "market",
-  "updated_at": "2027-01-01T12:34:53.961804+09:00",
+  "updated_at": "2027-01-02T06:10:43.908820+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2027-01-01T12:34:53.961804+09:00",
-    "latest_article_at": "2027-01-01T12:10:00+09:00",
+    "checked_at": "2027-01-02T06:10:43.908820+09:00",
+    "latest_article_at": "2027-01-02T06:09:40+09:00",
     "articles": 21,
     "sections": {
       "美国股市 / US Market": 8,
-      "日本株式市場 / Japan Market": 7,
-      "宏观经济与投资 / Macro & Investment": 6
+      "日本株式市場 / Japan Market": 6,
+      "宏观经济与投资 / Macro & Investment": 7
     },
     "shortfalls": {},
     "translations_missing": 0
   },
   "articles": [
     {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T11:37:11+09:00",
-      "headline": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-broadcom-to-anthropic-which-ai-stocks-ended-2026-with-biggest-gains-and-losses-11798769272104.html",
+      "date": "2027.01.02",
+      "published_at": "2027-01-02T04:08:51+09:00",
+      "headline": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-had-worst-since-190851585.html",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "US AI and semiconductor stocks ended the final trading session of 2026 on a mixed note on Thursday, December 31. Nvidia shares fell 1.33% to close at $134.85, AMD declined 1.41% to $466.37, and Broadcom dropped 1.74% to $386.85. Wall Street indices recorded their fourth consecutive session of losses, with the Dow falling 0.88% to 49,520.78, the S&P 500 declining 0.90% to 7,265.61, and the Nasdaq dropping 0.96% to 24,493.17. For the full year, the Dow gained 3.03%, the S&P 500 rose 6.14%, and the Nasdaq advanced 5.38%. Federal Reserve December meeting minutes indicated potential further rate hikes in 2027 if inflation remains elevated. Micron was a top semiconductor winner with a 139.44% surge, AMD shares rose 115.36%, and Broadcom gained about 11.8% in 2026. Conversely, Nvidia shares declined 27.74% over the year. Anthropic debuted on the Nasdaq on November 19, 2026, at an IPO price of $83 and closed at $143.41 on December 31, up approximately 72.8%. Concerns persisted over massive AI infrastructure investments and upcoming US restrictions on China's access to advanced semiconductor technology taking effect on January 1, 2027.",
-      "summary_zh": "美国人工智能与半导体股票在2026年最后一个交易日（12月31日星期四）涨跌互现。 英伟达股价下跌1.33%收于$134.85，AMD下跌1.41%至$466.37，博通股价下跌1.74%至$386.85。 华尔街三大股指均录得连续第四个交易日下跌，其中道琼斯工业平均指数下跌0.88%收于49,520.78点，标普500指数下跌0.90%收于7,265.61点，纳斯达克综合指数下跌0.96%收于24,493.17点。 就全年而言，道指上涨3.03%，标普500指数上涨6.14%，纳斯达克指数上涨5.38%。 美联储12月会议纪要显示，若通胀持续高企，2027年可能需要进一步加息。 美光科技成2026年表现最佳的半导体赢家之一，股价飙升139.44%，AMD股价上涨115.36%，博通上涨约11.8%。 相比之下，英伟达全年股价下跌27.74%。 Anthropic于2026年11月19日在纳斯达克上市，发行价为$83，12.31日收盘报$143.41，较发行价上涨约72.8%。 市场对人工智能基础设施的大规模投资以及定于2027年1月1日生效的美国对华半导体出口新限制措施持续感到担忧。"
+      "summary": "Tesla stock fell 13.3% in 2026, marking its worst year since 2022 despite selling more cars, as shares are heavily tied to artificial intelligence plans and falling profit forecasts. Cars generated 73% of Tesla's revenue in the first nine months of 2026. Shares dropped over 10% in one December day after SpaceX merger talks ended over price, and analysts cut 2027 to 2029 profit forecasts by more than 25%. The stock closed the year at $389.99, about 157 times expected annual earnings per share. Cox Automotive forecasted that Tesla's US sales fell 10.2% to 529,077 in 2026 after buyers lost a $7,500 federal tax credit in September 2025. Meanwhile, European registrations rose 53.3% to 311,753 through November.",
+      "summary_zh": "特斯拉股票在2026年下跌了13.3%，创下自2022年以来最差的年度表现。 尽管汽车销量增加，但股价严重依赖人工智能计划且预期利润下降。 在2026年前九个月，汽车业务贡献了特斯拉73%的收入。 由于关于价格的SpaceX合并谈判破裂，股价在12月的一天内跌幅超过10%，分析师也将2027至2029年的盈利预测平均下调了25%以上。 该股全年收于$389.99，约为预期每股年收益的157倍。 根据考克斯汽车的数据，由于买家在2025年9月失去了$7,500的联邦税收抵免，特斯拉2026年的美国销量预计下降10.2%至529,077辆。 与此同时，截至11月，欧洲的登记量增长了53.3%，达到311,753辆。"
+    },
+    {
+      "date": "2027.01.02",
+      "published_at": "2027-01-02T03:36:24+09:00",
+      "headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-broadcom-micron-nvidia-very-183624763.html",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Requisite Capital Management managing partner Bryn Talkington states that Broadcom, Micron, and Nvidia should perform well in 2027 due to market earnings growth, accounting for nearly eight percentage points of S&P 500 growth. Analysts expect Micron's normalized fiscal 2027 EPS to more than double from $75.52 to $180.22, while Nvidia's and Broadcom's EPS are projected to rise about 70%. Micron's growth relies heavily on DRAM prices, which rose about 180% in fiscal 2026, though TrendForce expects first-quarter contract prices for conventional DRAM to rise just 3% to 8% and NAND to fall 3% to 8%. Chip stocks ended 2026 facing pressures such as new China chip-export limits introduced on December 28, with Micron closing 44% below its June record.",
+      "summary_zh": "Requisite Capital Management管理合伙人布林·托金顿表示，由于市场盈利增长，博通、美光和英伟达在2027年应该会有很好的表现，这三家公司占标普500指数增长的近八个百分点。 分析师预计，美光2027财年的标准每股收益将从$75.52翻倍以上增至$180.22，而英伟达和博通的每股收益预计将增长约70%。 美光的增长严重依赖于在2026财年上涨约180%的DRAM价格，不过TrendForce预计传统DRAM的第一季度合同价格仅上涨3%至8%，NAND价格则下跌3%至8%。 由于12月28日出台的新中国芯片出口限制等压力，芯片股在2026年底表现疲软，美光收盘价较6月份的记录低44%。"
+    },
+    {
+      "date": "2027.01.02",
+      "published_at": "2027-01-02T01:07:00+09:00",
+      "headline": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2027/01/01/micron-surged-139-in-2026-as-ai-demand-delivered-record-revenue-and-sold-out-its-high-bandwidth-memory-for-2027/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Micron Technology stock surged 139% in 2026, closing at $680.03 on December 31, driven by record AI data center demand that resulted in record memory sales every quarter. On December 17, Micron reported record Q1 FY2027 revenue of $63.61 billion, an adjusted EPS of $39.93, and announced that its high-bandwidth memory supply for calendar 2027 is completely sold out with prices significantly higher than 2026. CEO Sanjay Mehrotra also disclosed a partnership with Apple encompassing approximately $8.5 billion in direct financial commitments for memory purchases from the Manassas, Virginia facility, alongside custom HBM4E development with NVIDIA. Free cash flow reached $63.61 billion in Q1, enabling the board to authorize a $36 billion increase to its share repurchase program.",
+      "summary_zh": "受人工智能数据中心持续需求推动，美光科技股价在2026年飙升139%，12月31日收于$680.03，各季度均实现创纪录的内存销售。 12月17日，美光公布了创纪录的2027财年第一季度营收$63.61 billion，调整后每股收益为$39.93，并宣布其2027日历年的高带宽内存供应已全部售罄，定价显着高于2026年。 首席执行官桑杰·梅hrotra还透露了与苹果的合作关系，其中包括约$8.5 billion的直接财务承诺，用于从弗吉尼亚州马纳萨斯工厂采购内存，同时正在与英伟达合作开发定制的HBM4E产品。 第一季度自由现金流达到$63.61 billion，促使董事会将其股票回购计划额度提高了$36 billion。"
+    },
+    {
+      "date": "2027.01.02",
+      "published_at": "2027-01-02T00:31:40+09:00",
+      "headline": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue",
+      "source": "WEEX",
+      "url": "https://www.weex.com/news/detail/these-3-ai-stocks-could-be-2027s-biggest-winners-if-nvidias-woes-continue-lqxxdektz7n8xqba29mssjmm",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Nvidia's dominance in AI infrastructure is facing challenges due to government scrutiny over GPUs reaching China and AI-powered software eroding its CUDA software moat. These struggles create opportunities for Alphabet, Broadcom, and Advanced Micro Devices in 2027. Alphabet's custom Tensor Processing Units are seeing production volumes set to match Nvidia in 2027, with Meta Platforms leasing TPU capacity from Crux AI and Alphabet receiving a $2.5 billion high-margin licensing fee per gigawatt. Broadcom continues to lead in application-specific integrated circuit technology, projecting AI revenue of $125 billion in fiscal 2027 and $230 billion in fiscal 2028 while shipping custom AI chips to four large customers in 2027 and five in 2028. Meanwhile, AMD is positioned to capture GPU market share and expand server CPU adoption through its Helios server.",
+      "summary_zh": "由于政府对图形处理器流向中国的审查以及人工智能软件削弱其CUDA软件护城河，英伟达在人工智能基础设施领域的统治地位正面临挑战。 这些困境为Alphabet、博通和超微半导体在2027年创造了机遇。 Alphabet的定制张量处理单元的生产规模预计将在2027年与英伟达相匹配，Meta Platforms将租赁Crux AI的TPU容量，Alphabet则获得每吉瓦$2.5 billion的高利润许可费。 博通继续在专用集成电路技术领域处于领先地位，预计2027财年人工智能收入将达到$125 billion，2028财年将达到$230 billion，并将在2027年向四家大客户、2028年向五家大客户出货定制人工智能芯片。 与此同时，AMD正通过其Helios服务器占据GPU市场份额并扩大服务器CPU的应用。"
     },
     {
       "date": "2027.01.01",
-      "published_at": "2027-01-01T10:50:00+09:00",
-      "headline": "Tesla Stock Drops 13% in 2026, While Lucid Falls 73% and Rivian 36%",
-      "source": "eletric-vehicles.com",
-      "url": "https://eletric-vehicles.com/general/tesla-stock-drops-13-in-2026-while-lucid-falls-73-and-rivian-36/",
+      "published_at": "2027-01-01T21:09:37+09:00",
+      "headline": "Door Handle Probe Might Change The Case For Investing In Tesla Stock (TSLA)",
+      "source": "Simply Wall St",
+      "url": "https://simplywall.st/stocks/us/automobiles/nasdaq-tsla/tesla/news/door-handle-probe-might-change-the-case-for-investing-in-tes",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Tesla shares ended 2026 down 13.3% at $389.99 on Thursday, marking their first yearly decline since 2022. Other US-listed EV makers dropped further, with Lucid losing 73.3% to close at $2.82 and Rivian falling 35.5% to $12.71. Nio shares dropped 50.4% and XPeng fell 54.1%, while General Motors rose 11.1% and Li Auto declined 26.7%. Tesla's steepest 2026 losses included a 14.5% fall on July 23 after a 57% drop in second-quarter operating income, and a 10.8% fall on November 5. Lucid's market value closed below $1 billion on November 20, and the company drew $750 million in December from a loan with an affiliate of Saudi Arabia's Public Investment Fund. Rivian fell 18.1% on July 7 after announcing a sale of 75 million new shares. XPeng recorded record deliveries of 60,041 vehicles in November but faced downgrades, while Polestar lost 91.2% and closed at $1.88.",
-      "summary_zh": "特斯拉股价在2026年最后一个交易日下跌13.3%至$389.99，创下自2022年以来的首次年度下跌。 其他在美国上市的电动汽车制造商跌幅更深，其中Lucid大跌73.3%，收于$2.82；Rivian下跌35.5%至$12.71。 蔚来汽车股价下跌50.4%，小鹏汽车下跌54.1%，而通用汽车上涨11.1%，理想汽车下跌26.7%。 特斯拉在2026年跌幅最大的几天包括7月23日因第二季度营业利润暴跌57%而下挫14.5%，以及11月5日下跌10.8%。 Lucid市值在11月20日首次跌破10亿美元，该公司于12月从沙特阿拉伯公共投资基金的关联公司获得$750 million贷款。 Rivian在7月7日宣布出售7500万股新股后大跌18.1%。 小鹏汽车11月交付量创下60,041辆的纪录，但仍遭遇评级下调；Polestar则暴跌91.2%，收于$1.88。"
+      "summary": "Tesla is facing an expanded National Highway Traffic Safety Administration probe into electronic exterior door handles covering about 3.7 million vehicles due to suspected faults linked to the 12-volt system. This regulatory investigation, combined with a 15-year US ban on Chinese-made vehicles and fresh copper tariffs, increases operating risk and cost complexity. Potential recall work and redesigns threaten to squeeze Tesla's 3.1% net margins while the company spends heavily on AI, robotics, and autonomy operations. Meanwhile, bearish analysts estimate that Tesla's spending of over $25 billion a year on robotics and in-house chips could push revenue to about $138.4 billion and earnings to $4.7 billion by 2029.",
+      "summary_zh": "特斯拉正面临美国国家公路交通安全管理局对其电子车外门把手进行的扩大调查，涉及约370万辆汽车，原因是怀疑故障与12伏系统有关。 这项监管调查，加上美国对中国制造车辆实施的为期15年的禁令以及新鲜的铜关税，增加了运营风险和成本复杂性。 潜在的召回工作和重新设计可能会挤压特斯拉3.1%的净利润率，而该公司正大量资金投入人工智能、机器人和自动驾驶业务。 与此同时，看跌分析师估计，特斯拉每年在机器人和内部芯片上花费超过$25b，到2029年其收入可能达到约$138.4b，盈利达到$4.7b。"
     },
     {
       "date": "2027.01.01",
-      "published_at": "2027-01-01T10:05:00+09:00",
-      "headline": "Magnificent Seven End 2026 Roughly Flat: Apple Surges 24%, Nvidia Plunges 28%",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/ffef19e7-3dca-4c80-a229-e4c7599ec2e6",
+      "published_at": "2027-01-01T18:57:02+09:00",
+      "headline": "President Trump's Portfolio Sells Broadcom Stock and Buys an AI Stock That Could Soar More Than 60%",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2027/01/01/president-trump-sells-broadcom-stock-buy-ai-stock-soar-60/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "The Magnificent Seven stocks ended 2026 essentially flat, with a simple average gain of 0.1%, underperforming the S&P 500's roughly 6% advance. Apple topped the group with a gain of about 24%, driven by a 21% rise in fiscal 2026 iPhone revenue to $254.1 billion, while capital expenditures fell about 29% to $9.04 billion and R&D spending rose 32.5% to $45.765 billion. Amazon placed second, supported by AWS revenue rising 39.3% in third-quarter 2026 to $46 billion and operating income reaching $17.8 billion. Nvidia fell over 27% to finish at the bottom, despite data center revenue for the quarter ended Oct. 25 more than doubling to $107.6 billion, as the stock was pressured by export control investigations, tightening restrictions, and leadership turmoil. Google Cloud revenue rose 103% to $30.7 billion in third-quarter 2026 with operating income over tripling to $11.1 billion, and Microsoft Azure revenue grew 48% in fiscal 2027's first quarter, though investor focus shifted to infrastructure spending returns.",
-      "summary_zh": "七大科技巨头股票在2026年基本持平，简单平均涨幅仅为0.1%，表现逊于标普500指数约6%的涨幅。 苹果公司以约24%的涨幅领跑该组合，其2026财年iPhone收入同比增长21%至$254.1 billion，资本支出下降约29%至$9.04 billion，研发支出增加32.5%至$45.765 billion。 亚马逊位居第二，得益于2026年第三季度AWS云业务收入同比增长39.3%至$46 billion，营业利润达到$17.8 billion。 尽管截至10月25日的季度数据中心收入翻倍至$107.6 billion，英伟达股价仍下跌超过27%垫底，主要受到出口管制调查、政策收紧以及领导层动荡的压榨。 谷歌云在2026年第三季度收入大涨103%至$30.7 billion，营业利润增至三倍以上达到$11.1 billion，微软Azure收入在2027财年第一季度增长48%，但投资者的关注点已转向基础设施支出的回报周期。"
+      "summary": "President Donald Trump's latest financial disclosures filed with the Office of Government Ethics reveal that his investment accounts sold Broadcom and purchased Nvidia in September. Broadcom was traded four times with net sales between $101,000 and $265,000, while Nvidia was traded five times with net purchases between $137,000 and $380,000. The White House stated that independent financial institutions manage the portfolio, meaning the trades do not necessarily reflect Trump's personal opinions. Meanwhile, Wall Street sees different upside potentials for the two semiconductor giants. Nvidia's median target price of $220 per share implies a 63% upside from its $135 price, supported by its dominant 75% revenue share in AI accelerators, full-stack hardware and software strategy, and robust CUDA platform. Nvidia reported third-quarter revenue increased 103% to $115.8 billion and non-GAAP earnings rose 111% to $2.68 per diluted share, with management expecting fourth-quarter revenue of about $130 billion. Conversely, Broadcom's median target price of $485 per share implies a 25% upside from its $387 price. Broadcom leads in custom AI accelerators known as XPUs and serves five major AI customers. Broadcom reported fourth-quarter revenue grew 97% to $35.4 billion, driven by a 245% increase in AI semiconductor sales to $22.3 billion, while non-GAAP earnings increased 101% to $3.91 per diluted share.",
+      "summary_zh": "美国总统唐纳德·特朗普向政府道德办公室提交的11月财务披露显示，其经纪账户在9月卖出了博通并买入了英伟达。 博通交易了4次，净销售额为101,000美元至265,000美元；英伟达交易了5次，净购买额为137,000美元至380,000美元。 白宫表示，独立金融机构管理着特朗普的投资组合，因此这些交易并不一定反映其个人观点。 华尔街对两家半导体公司的目标价预期不同，其中英伟达每股220美元的中位目标价暗示较135美元的现价有63%的上涨空间，博通每股485美元的中位目标价暗示较387美元的现价有25%的上涨空间。 英伟达公布最近一个季度营收增长103%至$115.8 billion，非美国通用会计准则每股摊薄收益上升111%至$2.68，管理层预计第四季度营收约为$130 billion。 博通公布第四季度营收增长97%至$35.4 billion，其中AI半导体销售额增长245%至$22.3 billion，非美国通用会计准则每股摊薄收益增加101%至$3.91。"
     },
     {
       "date": "2027.01.01",
-      "published_at": "2027-01-01T04:22:15+09:00",
-      "headline": "STOXX 600 beats S&P 500 in 2026 — would you move your money?",
-      "source": "Investor Junkie",
-      "url": "https://moneywise.com/investing/stocks/european-stocks-stoxx-600-sp500-ai-spending-2026",
+      "published_at": "2027-01-01T18:56:05+09:00",
+      "headline": "S&P 500 Targets Keep Rising: Barclays Joins HSBC, Tom Lee In AI-Earnings Bullish Chorus",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/sp-500-targets-rise-barclays-hsbc-tom-lee-ai-earnings-bullish-chorus/cZt7GKzRJzc",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "European shares closed the final trading day of 2026 lower but notched their fourth straight annual gain, with the STOXX 600 rising 11.9% and outperforming Wall Street's S&P 500 for the second consecutive year. The STOXX benchmark fell 0.05% on Thursday to 662.73 points. European equities benefited from a rotation away from US tech stocks and limited technology exposure. France's CAC 40 lost 2.8% amid concerns over finances and the 2027 presidential election, with French benchmark yields reaching 25-year highs above 4%. Oil prices soared following the US-Israeli war on Iran and US strikes in Cuba, driving energy shares up 40.8% for the top spot on the STOXX. Basic resources gained on copper price surges after President Donald Trump announced a 15% tariff on refined copper imports from January 1, 2027. Britain's FTSE 100 rose 0.05% on December 31 to 10,954.1 points, capping its sixth consecutive annual gain with a 10.3% rise for 2026, its longest winning streak since 1989.",
-      "summary_zh": "欧洲股市在2026年最后一个交易日收低，但仍连续第四年录得年度上涨，斯托克600指数全年上涨11.9%，连续第二年跑赢华尔街标普500指数。 该泛欧基准指数周四下跌0.05%至662.73点。 欧洲股市受益于资金从美股科技股的轮动以及较低的科技股权重。 受财务状况及2027年总统大选担忧拖累，法国CAC 40指数下跌2.8%，法国基准国债收益率创下25年来新高并突破4%。 由于美以对伊朗战争以及美国对古巴打击引发石油价格飙升，能源股全年大涨40.8%，成为斯托克指数中表现最好的板块。 在特朗普总统宣布自2027年1月1日起对精炼铜进口征收15%关税后，铜价飙升带动基础资源板块上涨。 英国富时100指数在12月31日微升0.05%至10,954.1点，2026年全年上涨10.3%，实现连续第六年上涨，创下自1989年以来的最长连涨纪录。"
+      "summary": "U. S. equities saw early morning declines on Wednesday, yet Wall Street strategists continue raising their year-end S&P 500 targets, driven by resilient corporate earnings and ongoing AI investments. Barclays raised its year-end S&P 500 target to 7,950 from 7,800, with Head of Equity Strategy Venu Krishna highlighting a standout technology-led earnings season and AI-driven earnings durability. Futures indicated a softer market opening, with Dow Jones Industrial Average futures down 0.37%, S&P 500 futures down 0.22%, and Nasdaq futures down 0.37%, while retail sentiment for SPY remained bullish on Stocktwits. HSBC previously lifted its year-end 2026 S&P 500 target to 8,100 from 7,650, pointing to strong earnings momentum with S&P 500 earnings growth nearing 40% in the first half of 2026 and a projected 25% expansion in the second half, alongside strong AI spending. Fundstrat’s Tom Lee maintained an 8,000 year-end target, emphasizing higher 2027 earnings expectations and conservative valuation multiples rather than multiple expansion, while previously warning of a potential 10% to 20% drawdown between August and October. The S&P 500 previously surpassed 7,800 and hit a record intraday high in August.",
+      "summary_zh": "周三早盘美国股市小幅走低，但华尔街策略师在坚挺的企业收益和持续的AI投资推动下，继续调高标普500指数的年底目标位。 巴克莱将标普500指数年底目标从7,800点上调至7,950点，股票策略主管维努·克里希纳指出由科技主导的出色财报季支持了AI驱动的盈利持久性。 期指显示开盘疲软，道指期货下跌0.37%，标普500期货下跌0.22%，纳斯达克期货下跌0.37%。 汇丰银行此前一天将2026年底标普500指数目标从7,650点上调至8,100点，股票策略主管妮可·伊努伊指出2026年上半年标普500企业盈利增长接近40%，且预计下半年将以25%的速度继续扩大，AI支出是关键催化剂。 Fundstrat的汤姆·李维持8,000点的年底目标，强调更高的2027年盈利预期和更保守的估值倍数。 标普500指数今年已攀升突破7,800点，并在8月创下约7,800点的盘中历史新高。"
     },
     {
       "date": "2027.01.01",
-      "published_at": "2027-01-01T04:20:00+09:00",
-      "headline": "S&P 500 set for weakest year since 2022 as some tech stocks slide, Fed hikes rates. Check your portfolio before the new year",
-      "source": "AOL.com",
-      "url": "https://www.aol.com/articles/p-500-set-weakest-since-192000000.html",
+      "published_at": "2027-01-01T18:47:39+09:00",
+      "headline": "Which Two Months Made the Stock Market's Year in 2026?",
+      "source": "StockTitan",
+      "url": "https://www.stocktitan.net/articles/stock-market-2026-year-in-review",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Wall Street's main indexes declined 1% on December 31, capping a turbulent year marked by AI-trade uncertainty, tighter monetary policy, and rising yields. The S&P 500 fell 1.20% to 7,243.70, the Dow Jones Industrial Average dropped 1.10% to 49,413.31, and the Nasdaq Composite lost 1.45% to 24,370.38, with all three indexes poised for their smallest annual gains since 2022. Reports of US President Donald Trump weighing fresh attacks on Iran sent Brent crude futures up 5% to over $89 a barrel, pushing the 10-year Treasury yield to 5.187%. The S&P 500 information technology index fell 1.6%, with Microsoft down 1.5% and Apple down 1.1%. Nvidia dropped 1.4%, weighed down by export control scrutiny and related investigations, though it maintains a $3.2 trillion valuation. The Federal Reserve raised rates twice by 25 basis points each in 2026 following inflation pressures from the oil spike. Freeport-McMoRan jumped 13% and Southern Copper gained 5.4% following the announced copper tariffs.",
-      "summary_zh": "华尔街主要股指在12月31日下跌1%，结束了由人工智能交易不确定性、收紧的货币政策及收益率上升所主导的动荡一年。 标普500指数下跌1.20%至7,243.70点，道琼斯工业平均指数下跌1.10%至49,413.31点，纳斯达克综合指数下跌1.45%至24,370.38点，三大指数均创下自2022年以来最小的年度涨幅。 有报道称美国总统唐纳德·特朗普正权衡对伊朗实施新一轮打击，导致布伦特原油期货上涨5%至每桶$89以上，并推动10年期美债收益率升至5.187%。 标普500信息技术指数下跌1.6%，其中微软下跌1.5%，苹果下跌1.1%。 英伟达股价下跌1.4%，受到出口管制审查及相关调查的拖累，但其市值仍维持在$3.2 trillion。 由于油价暴涨加剧通胀，美联储在2026年两次各加息25个基点。 在宣布铜关税后，自由港麦克莫兰公司股价大涨13%，南方铜业上涨5.4%。"
+      "summary": "In 2026, the S&P 500 rose 6.1%, the Dow gained 3.0%, and the Nasdaq Composite increased 5.4% without dividends, marking their weakest year since 2022. The S&P 500 gained 16.1% over its two best months of April and May—with April adding 10.4% and May adding 5.1%—while losing 8.6% across the remaining ten months. With dividends reinvested, the S&P 500 returned 7.38%. March was the worst month with a 5.1% loss, and eight out of twelve months declined, culminating in four straight monthly losses from September to December. Market swings throughout the year were attributed by Reuters and the Associated Press to tariffs, the war with Iran, AI stocks, and interest rates. A January 20 selloff of 2.1% stemmed from tariff threats against eight European countries over Greenland. The U. S. and Israel attacked Iran on February 28, leading to market losses through March due to oil shipment doubts, followed by a 2.5% S&P 500 rebound on April 8 after a two-week ceasefire announcement that dropped Brent crude 13.3% to $94.75 a barrel. AI stocks drove both the May technology rally of over 15% and the autumn downturns, including a 4.4% drop on November 5 and a 3.7% drop on November 20 that pushed the index into a correction over borrowing costs, bubble criticisms, and midterm election outcomes. Nvidia also saw CEO changes in November, with Jensen Huang resigning on November 12 and being reinstated on November 23.",
+      "summary_zh": "2026年，标普500指数上涨6.1%，道指上涨3.0%，纳斯达克综合指数上涨5.4%，为2022年下跌以来最弱的一年。 标普500指数在4月和这两个最佳月份累计上涨16.1%（其中4月单月大增10.4%，5月上涨5.1%），而在其余十个月中下跌了8.6%。 如果计入股息再投资，标普500指数回报率为7.38%。 3月是表现最差的月份，跌幅达5.1%，全年十二个月中有八个月下跌，9月至12月更创下连续四个月下跌的纪录。 路透社和美联社将许多大型市场波动归因于关税、与伊朗的战争、AI股票以及利率。 1月20日2.1%的抛售源于针对格陵兰岛争端对八个欧洲国家的关税威胁。 美国和以色列于2月28日攻击伊朗，导致3月股市因石油运输疑虑而下跌；4月8日宣布两周停火后标普500指数反弹2.5%，布伦特原油当日下跌13.3%至每桶94.75美元。 AI股票既推动了5月科技股超15%的涨幅，也引发了秋季的下跌，其中包括11月5日因借贷成本和泡沫批评导致4.4%的跌幅，以及11月20日触发调整的3.7%跌幅。 英伟达还在11月两度更换首席执行官，延森·黄于11月12日辞职，随后于11月23日复职。"
     },
     {
       "date": "2027.01.01",
-      "published_at": "2027-01-01T03:45:52+09:00",
-      "headline": "Tesla shares could end the year down for the first time since 2022. What should we watch for next?",
-      "source": "Oninvest",
-      "url": "https://en.oninvest.com/article/tesla-shares-could-end-the-year-down-for-the-first-time-since-2022-what-should-we-watch-for-next",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Tesla shares are on track to end the year down for the first time since 2022, driven by waning enthusiasm for AI products, a failed merger with SpaceX, and rising transformation costs. During trading on December 31, Tesla's stock fell by about 0.8% and nearly 15% since the start of the year. Wall Street analysts have cut profit forecasts for the next three years by over 25%, and investors increasingly expect concrete results in robotics and autonomous driving by 2027 rather than grand promises.",
-      "summary_zh": "特斯拉股价正迎来2022年以来的首次年度下跌，主要受到人工智能产品热情消退、与SpaceX合并失败以及转型成本上升的影响。 在12月31日的交易中，特斯拉股价下跌约0.8%，自今年年初以来已下跌近15%。 华尔街分析师将未来三年的利润预测下调了25%以上，投资者越来越期望该公司在2027年能在机器人和自动驾驶领域交出具体成果，而非宏大承诺。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T00:55:45+09:00",
-      "headline": "Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027",
-      "source": "Stocks Down Under",
-      "url": "https://stocksdownunder.com/micron-stock-forecast-2027-wall-street-upside/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Micron Technology is approaching the end of 2026 with shares down 42% from June highs, though still up around 145% for the year. On December 17, Micron reported record revenue of US$63.61 billion for the first quarter of fiscal 2027, with adjusted earnings per share of US$39.93. The company secured customer commitments covering over 80% of remaining fiscal 2027 volume and nearly 50% of fiscal 2028 volume, along with US$172 billion in remaining performance obligations, driven by high-bandwidth memory demand and AI data center expansion.",
-      "summary_zh": "美光科技在2026年底临近之际，股价较6月高点下跌了42%，但今年全年涨幅仍约为145%。 12月17日，美光公布2027财年第一季度创纪录的US$63.61 billion营收，调整后每股收益为US$39.93。 在强大的高带宽内存需求和AI数据中心扩张推动下，该公司已获得覆盖2027财年剩余量80%以上以及2028财年近50%的客户承诺，并拥有US$172 billion的剩余履约义务。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T00:35:47+09:00",
-      "headline": "What's Going On With Apple Stock on Thursday?",
-      "source": "NewsBreak: Local News & Alerts",
-      "url": "https://www.newsbreak.com/benzinga-520061/5100906225924-what-s-going-on-with-apple-stock-on-thursday",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Apple Inc. shares traded on Thursday with investors weighing AI expectations, supply-chain developments, and legal reviews after closing Wednesday at $339.88. Dan Ives of Yorkville Ives estimated AI could add $75 per share to Apple's valuation, while reports noted delivery times for iPhone Duo fell to 2-3 days, approaching supply-demand equilibrium. Additionally, federal court orders called for private review of 50 documents in the App Store dispute with Epic Games.",
-      "summary_zh": "苹果公司股价在周四进行交易，此前周三收盘价为$339.88，投资者正在权衡人工智能预期、供应链动态和法律审查。 Yorkville Ives的丹·艾夫斯估计人工智能可为苹果估值每股增加$75，而报道指出iPhone Duo的交付时间已降至2-3天，接近供需平衡。 此外，联邦法院命令要求在与Epic Games的App Store纠纷中对50份文件进行私下审查。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T12:10:00+09:00",
-      "headline": "半導体株は好決算でも売られる…ファンドマネージャーが11月にすぐ買わなかった理由と、銘柄ごとに変える「買い時」の目安",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/ea33227e1704469fe6c6426ca1bd1c620051695c",
+      "published_at": "2027-01-01T21:56:07+09:00",
+      "headline": "相場展望 日本株：今年の課題、➀金利上昇➁牽引役交代か、AI・半導体⇒好業績",
+      "source": "ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33202656/",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "半導体関連株が好決算を発表しても売られる状況の中、fundnoteのファンドマネージャーである川合直也氏は2026年11月にすぐには買い付けを行わなかった。 業界全体のデータセンター投資の先行きに対する懸念から、個別企業の好決算がセクター全体の下落トレンドを反転させるとは考えなかったためである。 ただし、企業ごとの株価変動要因を分析し、企業固有の材料で動く割合が高い銘柄については好決算後の上昇直後でも買いに向かうなど、銘柄の特性に応じて買い時の判断基準を変えている。",
-      "summary_zh": "在半导体相关股票公布良好财报却遭到抛售的情况下，fundnote的基金经理川合直也于2026年11月并没有立即进行买入。 由于担心行业整体的数据中心投资前景，他认为个别企业的良好财报并不能扭转整个板块的下跌趋势。 不过，他会分析每只股票的股价变动因素，对于受企业自身因素驱动比例较大的标的，即使在好消息公布后股价上涨也会选择买入，根据股票的特性调整买入时机的判断标准。"
+      "summary": "U. S. stock markets declined across four consecutive trading sessions at the end of December 2026, pressured by rising Treasury yields, geopolitical tensions, and uncertainties surrounding AI trading and Federal Reserve interest rate hikes. On December 28, the Dow fell 57 points to 50,481 following U. S. military attacks on military facilities in Havana, Cuba, while President Trump stated he would allow the passage without signing of the 2026 Export Control Modernization Act restricting advanced semiconductors to China. Gold prices dropped amid a stronger dollar and 2027 rate hike expectations, with spot gold falling over 35% from its January record high of $5,594. On December 29, the Dow fell 25 points to 45,455 as Alphabet shares dropped 1.6% after Google announced that two Gemini generative AI model code copies were stolen by hackers. On December 30, the Dow plunged 493 points to 49,962 following reports that SpaceX technicians secretly utilized Anthropic's AI model to train Grok, alongside the release of the December 8-9 FOMC meeting minutes showing nearly all participants judged further federal funds rate target range increases would likely be appropriate. On December 31, the Dow dropped 441 points to 49,520 as the 10-year Treasury yield surged to 5.2%, a level not seen since October 14, following reports that Trump considered new attacks on Iran. For the entire year, the S&P 500 gained 6.14%, the Nasdaq composite rose 5.38%, and the Dow gained 3.03%, while the Federal Reserve implemented rate hikes of 0.250% in September and December.",
+      "summary_zh": "在美债收益率上升、地缘政治紧张局势以及围绕AI交易和美联储加息的不确定性压制下，2026年12月底美国股市连续四个交易日下跌。 12月28日，因美军对古巴哈瓦那军事设施发动攻击，且特朗普总统表示将容纳但不签署限制对华先进半导体的2026年出口管制现代化法案，道指下跌57点至50,481点；金价因美元走强和2027年加息预期而下跌，现货黄金较1月创下的5,594美元历史最高纪录下跌超过35%。 12月29日，道指下跌25点至45,455点，谷歌母公司Alphabet股价下跌1.6%，此前谷歌宣布其两个Gemini生成式AI模型代码副本被黑客通过非法入侵盗取。 12月30日，道指暴跌493点至49,962点，此前有报道称太空探索技术公司SpaceX的技术人员曾秘密利用美国安Anthropic的AI模型来训练Grok，同时美联储公布的12月8日至9日FOMC会议纪要显示几乎所有参与者认为联邦基金利率目标区间进一步调升可能是合适的。 12月31日，道指下挫441点至49,520点，10年期美债收益率飙升至5.2%，创下10月14日以来的最高水平。 全年下来，标普500指数上涨6.14%，纳斯达克综合指数上涨5.38%，道指上涨3.03%，而美联储分别在9月和12月实施了0.250%的加息。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T20:24:55+09:00",
+      "headline": "SAP S/4HANA移行の「落とし穴」2026",
+      "source": "日経クロステック",
+      "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03751/",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "SAP's older ERP ECC 6.0 standard maintenance is scheduled to end by the close of 2027, forcing companies into an urgent transition to the new S/4HANA platform. Entering 2026, Japanese corporations such as TOYO TIRE, Kansai Paint, and Yaskawa Electric disclosed transition-related disruptions and earnings impacts during their financial results announcements. Internationally, similar cases involving delayed operations, budget overruns, and prolonged migration timelines have become prominent, shedding light on the structural difficulties inherent in migrating to S/4HANA. Troubles following the system switch resulted in specific financial impacts for Japanese companies, including 16 billion yen at Kansai Paint. The situation highlights widespread challenges across implementation, immediate post-launch, and post-migration phases as businesses rush to meet the 2027 deadline.",
+      "summary_zh": "德国思爱普SAP旧版ERP（企业资源规划系统）ECC 6.0的标准维护将于2027年底到期，促使企业进入向新版S/4HANA系统过渡的紧迫阶段。 进入2026年以来，TOYO TIRE、关西涂料和安川电机相继在财报发布会上公开了移行过程中产生的混乱及对业绩的影响。 在海外，运行延期、预算超支以及移行长期化等案例也十分显著，突显出S/4HANA移行所内含的结构性难度。 切换后的故障对企业业绩造成了实际影响，其中包括关西涂料受此影响达16亿元，这反映出企业在应对2027年期限时在导入、上线及移行各个阶段普遍面临的困难与落脚点。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T20:16:34+09:00",
+      "headline": "どうやら、信越化学から東京エレクトロンまで、日本の業界幹部たちを一斉にインタビューしたようだ！",
+      "source": "Moomoo",
+      "url": "https://www.moomoo.com/ja/community/feed/apparently-they-interviewed-a-bunch-of-japanese-industry-executives-from-117886300586389?chain_id=Name1K9-3FXPhg.1ljf8qg&global_content=%7B%22promote_id%22%3A13328%2C%22sub_promote_id%22%3A40%2C%22f%22%3A%22www.moomoo.com%2Fja%2Fstock%2F6954-JP%22%7D",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "信越化学から東京エレクトロンまで日本の業界幹部を対象とした調査で、2027年の一番人気銘柄として最も多くの票を集めたのは8票の伊藤忠商事だった。 ファナックが普通議決権6票で続き、日立製作所、MUFG、信越化学工業、東京エレクトロン、富士フイルムが5票で同率首位となった。 バックテストでは、信越化学工業社長の均等加重ポートフォリオの過去2年間の累積リターンが+203.6%と際立ったパフォーマンスを示した一方、第1位の銘柄群を集めたバックテスト結果は累積リターン+36.8%でインデックスを若干下回った。 今年の同社長の推奨銘柄にはキオクシアが挙げられている。",
+      "summary_zh": "在一项针对从信越化学到东京电子等日本行业高管的调查中，伊藤忠商事以8票获得最多票数，成为2027年最受欢迎的股票。 发那科以6票普通表决权紧随其后，日立制作所、三菱日联金融集团、信越化学工业、东京电子和富士胶片以5票并列首位。 回测结果显示，信越化学工业社长的等权重投资组合在过去两年的累计回报率为+203.6%，表现突出；而第一名股票组合的回测结果为累计回报率+36.8%，略低于指数。 今年该社长的推荐股票包括铠侠。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T12:00:00+09:00",
+      "headline": "2026年総括！好決算でも買わない株、上昇しても買う株…半導体株急落でプロが使い分けた「買い時」の判断",
+      "source": "みんかぶ（マガジン）",
+      "url": "https://mag.minkabu.jp/money/45800/",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "2026年11月、fundnoteのファンドマネージャーである川合直也氏は、好決算を発表した半導体関連株について、安値に見えてもすぐには買い付けを行わなかった。 個別企業の好決算がAI・半導体相場全体の下落トレンドを反転させるとは考えず、セクター全体のトレンドが変わるのを待つ方針をとったためである。 一方で、株価が業界全体のトレンドで動く割合と企業固有の材料で動く割合を整理し、企業固有の要因が9割を占めると考える銘柄については、好決算を受けて株価が上昇した直後でも買いに向かうことがある。 景気敏感銘柄と企業独自の成長で動きやすい銘柄では、同じ好決算でも買い時の判断が異なる。",
+      "summary_zh": "2026年11月，fundnote基金经理川合直也对发布了良好财报的半导体相关股票并未立即进行买入，尽管这些股票看起来价格低廉。 他认为个别企业的良好财报并不能扭转人工智能与半导体板块整体的下跌趋势，因此决定等待整个行业趋势发生变化。 另一方面，他会梳理股票因行业整体趋势变动与因企业自身因素变动的比例，对于认为企业自身因素占9%的股票，即便在财报利好导致股价上涨后也会直接进行买入。 对于景气敏感型股票和容易因企业自身成长而波动的股票，即使面对相同的利好财报，其买入时机的判断也有所不同。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T10:00:00+09:00",
+      "headline": "【2027年展望】個人投資家の6割が日経平均株価の上昇を予想。最多は「7万円」、3割超が最高値更新を期待",
+      "source": "Newscast.jp",
+      "url": "https://newscast.jp/smart/news/8685001",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "株の学校ドットコムが全国の20代から70代の個人投資家800人を対象に実施した2027年の株式市場に関する意識調査によると、有効回答729人のうち60.8%が日経平均株価は調査日より上がると予想した。 最も多かった予想は70,000円で、2026年の最高値を更新する73,000円以上を見込む人も31.7%に達した。 年代別では20代の76.9%が上昇派で、73,000円以上を選んだ割合も56.0%と半数を超えた一方、60代では上昇派が52.4%、下落派が40.3%となった。 また、2026年に100万円以上の利益を得た人の76.2%が上昇を期待している。",
+      "summary_zh": "根据“股票学校닷コム”针对全国20多岁至70多岁共800名个人投资者进行的2027年股票市场意识调查，在729份有效回答中，60.8%的人预测日经平均指数将高于调查当日水平。 预测最多的金额为70,000日元，预计将突破2026年最高纪录达到73,000日元及以上的人数占比达到31.7%。 从年龄来看，20多岁人群中有76.9%看涨，选择73,000日元以上的比例也超过半数达到56.0%；而60多岁人群中看涨派占52.4%，看跌派占40.3%。 此外，在2026年获得100万日元以上利润的人群中，有76.2%对上涨抱有期待。"
     },
     {
       "date": "2027.01.01",
@@ -122,74 +166,74 @@
       "url": "https://automaton-media.com/articles/newsjp/20270101-488062/",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "ソニーグループの5社が2026年12月28日に米国政府を相手取る訴訟を提起し、2026年2月に違法と判断されたトランプ関税（IEEPAに基づく関税）の速やかな全額還付と利息の支払いを求めている。 米国連邦最高裁判所の判断を受けて多くの関税がすでに還付されているものの、全額還付の不透明さや返還対象の制限を懸念して提訴に至った。 ソニーグループは2026年度中に約800億円の還付を見込んでおり、任天堂など他のゲーム企業も同様の関税還付を巡る訴訟を起こしている。",
-      "summary_zh": "索尼集团的5家公司于2026年12月28日对美国政府提起诉讼，要求迅速全额退还被判定为非法的特朗普关税（基于IEEPA的关税）及利息。 尽管根据美国联邦最高法院的裁决，许多关税已经退还，但由于担心全额退还的不确定性以及退还对象的限制，因而引发了此项诉讼。 索尼集团预计在2026财年内获得约800亿日元的退税，任天堂等其他游戏公司也针对类似的关税退还提起诉讼。"
+      "summary": "ソニーグループの5社が現地時間2026年12月28日、米国政府を相手取る訴訟を提起した。 2026年2月に米国で違法と判断されたドナルド・トランプ米国大統領の関税措置について、速やかな全額還付を求めている。 原告側は、商品輸入時に国際紧急経済権限法に基づく関税の支払いを義務付けられて損害を受け、最高裁の判断後も全額が還付されていないと主張し、利息を含めた速やかな全額返還を求めている。 ソニーグループは2026年度中に約800億円の関税還付を見込んでいることを明らかにしていたが、今回の原告5社が求める具体的な金額は不明である。 トランプ関税の還付を巡っては任天堂も同様の訴訟を提起し、2027年3月期第1四半期に約3億ドルの還付を受けたことを明かしている。",
+      "summary_zh": "索尼集团旗下的5家公司于当地时间2026年12月28日对美国政府提起了诉讼。 针对美国总统唐纳德·特朗普于2026年2月被美国判定为非法的关税措施，原告要求迅速全额退还。 原告方主张，其在进口商品时被强制缴纳根据国际紧急经济权力法制定的关税并因此遭受损失，且在最高法院作出裁决后关税仍未全额退还，因此要求连同利息在内迅速全额退款。 索尼集团此前曾透露预计在2026财年内获得约800亿日元的关税退税，但本次提起诉讼的5家原告要求的具体金额目前尚不明确。 围绕特朗普关税的退还问题，任天堂也曾提起过类似诉讼，并透露已在2027财年第一季度收到了约3亿美元的退税。"
     },
     {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T07:01:00+09:00",
-      "headline": "【キオクシア株70倍などテンバガー123銘柄達成の愛鷹さん厳選3銘柄】TOPIX採用後の調整が狙い目の通信株、好業績の外食株、半導体と医薬品の「ダブルテーマ株」に注目！",
-      "source": "マネーポストWEB",
-      "url": "https://www.moneypost.jp/1480627",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "現役サラリーマン投資家の愛鷹さんは、2026年の1年間だけで26銘柄のテンバガーを達成し、通算123銘柄に到達した。 キオクシアホールディングスは上場から約1年半で70.53倍となり上昇率1位を記録した。 2026年12月上旬時点で株価が約2.5倍、同月下旬には約3倍となった網屋に続き、愛鷹さんが2027年に注目する大化け期待銘柄として沖縄セルラー電話を挙げた。 沖縄セルラー電話は2026年10月30日にTOPIXの構成銘柄に新たに採用され、採用期待による上昇後に下落して高値から約3割下落した水準でもみ合っている。 売上高の伸びは1ケタ台だが、中間期の経常利益は約30％増加しており、10月に2027年3月期の通期業績予想を上方修正した。 少子化が進む中でも沖縄県は世帯数の伸びが大きい数少ない地域であり、同社のサービス利用率は過半と非常に高く競争力は際立っている。 好調な業績を背景に、2027年末までに株価が上場来高値を超えてくる可能性がある。",
-      "summary_zh": "现役上班族投资者爱鹰在2026年一年内便达成26只十倍股，累计总数达到123只。 铠侠控股在上市后约一年半内达到70.53倍，创下涨幅第一的记录。 继2026年12月上旬股价约为2.5倍、下旬达到3倍化的网屋之后，爱鹰列举了其在2027年看好的有望大幅上涨的3只股票之一——冲绳蜂窝电话。 冲绳蜂窝电话于2026年10月30日新纳入TOPIX成份股，在因纳入预期而上涨后又告下跌，目前在较最高价下跌约3成的水平附近盘整。 该公司营业收入增幅虽为个位数，但中期经常利润增长约30％，并在10月上调了2027年3月财年的全年业绩预期。 尽管少子化持续，冲绳县却是日本少数几家住户数增长显著的地区之一，该公司的服务利用率超过半数，当地竞争力极为突出。 在良好业绩的背景下，爱鹰认为其股价有可能在2027年底前超越历史最高价。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T07:00:19+09:00",
-      "headline": "2027年の日経平均株価見通し｜「未辛抱」の年、7万円台を再び目指せるか？大発会後の注目点と年間展望 2027年1月1日",
-      "source": "外為どっとコム",
-      "url": "https://www.gaitame.com/media/entry/2027/01/01/070000",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "2027年の日経平均株価について、テクニカルアナリストの岩田仙吉氏は干支の格言である「未辛抱」のように年後半まで大きく動きにくいと予想している。 日経平均は6月の7万2,000円台から11月に5万6,000円台へ下落し、12月18日の日銀による政策金利1.5%への引き上げ後も6万円を超えて推移している。 上値が重い理由として、日米の金利上昇による資金調達への影響や、AI向け巨額投資に対する収益化への懸念、米国での対中半導体輸出規制法案を巡る不透明感が挙げられている。 2027年第1週は1月8日夜の米雇用統計が最大の注目点であり、日本市場は1月11日が成人の日で休場となる。 年間展望として、前半は金利上昇やAI投資への不安から価格が上がりにくく、4月の政治的イベントなども重なるが、後半は東証プライム市場の3月決算企業の純利益が前期比で約2割増える見通しや利上げ終了の観測から、企業の利益が伸びれば再び7万円台を目指す展開になるとしている。 ただし、リスクシナリオとして米半導体株の急落や急激な円高・ドル安が重なった場合には5万6,000円台まで下落する恐れがある。",
-      "summary_zh": "关于2027年的日经平均指数，技术分析师岩田仙吉预测，正如生肖俗语“未辛抱”所言，在下半年之前该指数很难出现大幅波动。 日经平均指数从6月的7万,2000日元区间下跌至11月的5万,6000日元区间，在12月18日日本央行将政策利率上调至1.5%之后，依然维持在6万日元上方。 上涨乏力的原因包括日美加息对资金筹措的影响、对人工智能巨额投资能否带来收益的担忧，以及围绕美国对华半导体出口管制法案的不确定性。 2027年第一周的最大看点是1月8日晚间的美国非农就业数据，日本市场则因1月11日是成人之日而休市。 对于全年展望，上半年由于加息和对AI投资的担忧，价格难以走高，且伴随4月的政治事件等因素，但下半年如果东证主板市场3月结算企业的纯利润较上一财年预计增长约两成，加之加息周期结束的预期带动企业利润增长，该指数有可能再次向7万日元大关发起冲击。 不过，作为风险情景，若美国半导体股急剧暴跌与急剧的日元升值、美元贬值相互叠加，则存在跌回5万,6000日元区间的风险。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T06:00:00+09:00",
-      "headline": "年頭所感2027：ソフトバンク 宮川 潤一",
-      "source": "ケータイ Watch",
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2168673.html",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "ソフトバンクの宮川潤一社長執行役員兼CEOは2027年の年頭所感で、2026年はAIの進化によりAIエージェントの普及やサイバー攻撃の高度化が進んだ一年だったと振り返った。 同社は成長戦略「Activate AI for Society」のもと新たな中期経営計画をスタートさせ、全てのセグメントが順調に推移し、2026年度上期の売上高、営業利益および純利益で過去最高を更新して通期業績予想を上方修正した。 グループではPayPayが米NASDAQ市場に上場を果たした。 モバイル事業では携帯電話サービスが20周年を迎え、ネットワーク品質の向上や5G SAエリアの拡大を進め、通信とAIを融合させるAI-RANの商用化やAIデータセンター向けの「Infrinia AI Cloud OS」の開発に取り組んでいる。 2027年はAIプラットフォーマーとしての進化を加速させ、3月には「MWC Barcelona」に初出展しグローバルでの事業展開を本格化させる方針を示した。 また、サイバーセキュリティ分野では、自社システムの対策強化に加え、SB OAI Japanが提供する「Patching as a Service」などを通じて社会や産業全体の安全性向上に取り組むとしている。",
-      "summary_zh": "软银公司代表取締役社长执行役员兼CEO宫川润一在2027年新年致辞中回顾称，2026年是因人工智能进化而推动AI智能体普及以及网络攻击日益复杂的一年。 该公司在增长战略“Activate AI for Society”下启动了新的中期经营计划，各业务板块均运行顺利，2026财年上半年的营业收入、营业利润和净利润均创下历史新高，并上调了全年业绩预期。 集团方面，PayPay实现了美国纳斯达克市场上市。 在移动业务方面，手机服务迎来了20周年，公司推进了网络质量的提升及5G SA区域的扩大，并致力于融合通信与AI的AI-RAN商业化以及面向AI数据中心的“Infrinia AI Cloud OS”开发。 2027年，公司将加速向AI平台运营商演进，并计划于3月首次参加“MWC Barcelona”，全面开启全球业务拓展。 此外，在网络安全领域，除了加强自身系统的防护措施外，还将通过SB OAI Japan提供的“Patching as a Service”等服务，致力于提升整个社会和产业的安全性。"
-    },
-    {
-      "date": "2026.12.31",
-      "published_at": "2026-12-31T18:45:29+09:00",
-      "headline": "サンディスク | SNDK 株価動向とリアルタイム相場",
-      "source": "BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/quote/SNDK",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "サンディスク（SNDK）の株価は、12月31日のニューヨーク市場の取引終了時点で83.77 USDとなり、前日比1.78 USD（2.08%）下落した。 時間外取引では83.6543 USDで取引された。 当日の株価範囲は82.93から86.57 USD、時価総額は952.2億 USDである。 決算発表日は2027年2月10日を予定している。 52週株価範囲は67.02から2,354.3899 USD、直近12ヶ月のPERは5.59、直近12ヶ月のEPSは81.53 USDとなっている。",
-      "summary_zh": "闪迪（SNDK）的股价在12月31日纽约市场交易结束时报83.77 USD，较前一交易日下跌1.78 USD（2.08%）。 盘后交易中报83.6543 USD。 当日股价波动区间为82.93至86.57 USD，市值达952.2亿 USD。 财报发布日预定为2027年2月10日。 过去52周的股价波动区间为67.02至2,354.3899 USD，最近12个月的市盈率（PER）为5.59，最近12个月每股收益（EPS）为81.53 USD。"
-    },
-    {
-      "date": "2026.12.31",
-      "published_at": "2026-12-31T18:26:00+09:00",
-      "headline": "ソフトバンクグループ、646億ドルをOpenAIに投じる―孫正義氏は社債発行で資金調達に転換、年間利息は最大60億ドルに",
-      "source": "BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/63d154d2-cb00-41f3-b122-d6c58e6daa81",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "ソフトバンクグループはOpenAIへの出資約束を履行するため、2025年9月に銀行のつなぎ融資に代えて約111億ドルの外貨建てハイイールド債を発行し、最長7年半まで返済期限を延ばした。 これによりソフトバンクのOpenAIへの累計投資額は646億ドルに達した。 しかし、12月5日には5年物CDSスプレッドが約585ベーシスポイントに上昇し2009年8月以来の最高水準を記録したほか、2027年3月までの会計年度に少なくとも60億ドルの利息を支払わなければならないと試算されている。 資金調達をめぐっては、2025年8月にIntel株の引き受け契約を結んで8月に先渡契約で73.5億ドルを前受けしたほか、9月にはArm株を担保に借り入れて既存の融資を全額返済した。 また、2025年6月から12月の間にT-Mobile株の売却で127億ドル超を確保し、10月にはエヌビディア株約3,210万株を売却して58.3億ドルを得た。 一方で、米オハイオ州などのデータセンター建設を巡り、エヌビディアからサーバー室の賃貸契約に伴う15億ドルの前払金がもたらされたほか、OpenAIとは日本で企業向けAIサービスの普及を担う合弁会社SB OAI Japanを設立している。",
-      "summary_zh": "软银集团为履行对OpenAI的投资承诺，于2025年9月发行了约111亿美元的外币高收益债券以替代银行过渡贷款，并将还款期限延长至最长7年半。 这使得软银对OpenAI的累计投资额达到了646亿美元。 然而，12月5日其5年期信用违约互换（CDS）利差上升至约585个基点，创下2009年8月以来的最高水平，同时据测算其必须在截至2027年3月的财年中支付至少60亿美元的利息。 在资金筹措方面，软银于2025年8月签署了英特尔股票承销协议并通过8月的远期协议预收了73.5亿美元，9月则以Arm股票作担保借款并全额偿还了原有贷款。 此外，在2025年6月至12月期间，通过出售T-Mobile股票筹集了超过127亿美元，10月通过出售约3,210万股英伟达股票获得了58.3亿美元。 另一方面，围绕美国俄亥俄州等地的数据中心建设，英伟达通过服务器机房租赁合同提供了15亿美元预付款，软银还与OpenAI在日本成立了负责普及企业级AI服务的合资公司SB OAI Japan。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T10:40:05+09:00",
-      "headline": "Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027",
-      "source": "Wolf Street",
-      "url": "https://wolfstreet.com/2026/12/31/long-term-treasury-yields-spike-20-year-treasury-yield-to-5-62-10-year-to-5-21-it-started-two-weeks-ago/",
+      "date": "2027.01.02",
+      "published_at": "2027-01-02T06:09:40+09:00",
+      "headline": "USD/JPY Price Forecast — USDJPY (162.92) 163.99 Upside Target on 5.21% Treasury Yield and Intervention Risk",
+      "source": "TradingNEWS",
+      "url": "https://www.tradingnews.com/news/usd-jpy-ends-2026-at-162-92-after-27-trillion-yen-intervention-163-99-target-opens-above-163",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "In a shortened and tumultuous final trading day of 2026, long-term US Treasury yields spiked significantly. The 10-year Treasury yield rose 15 basis points to 5.21%, the 30-year yield rose 11 basis points to 5.58%, and the 20-year yield increased 12 basis points to 5.62%. The surge was driven by nasty core services inflation data, an increasingly hawkish Federal Reserve signaling rate hikes, and rising oil prices above $80 per barrel following new rhetoric from Trump about Iran. Yields across maturities of 3 years and longer climbed back over 5%, creating a peculiar setup for 2027 as the bond market faces further potential rate hikes and possible Fed balance sheet shifts.",
-      "summary_zh": "在2026年缩短且动荡的最后一个交易日中，长期美国国债收益率大幅飙升。 10年期国债收益率上涨15个基点至5.21%，30年期收益率上涨11个基点至5.58%，20年期收益率上涨12个基点至5.62%。 此次收益率飙升是由糟糕的核心服务通胀数据、美联储日益鹰派并暗示加息的立场，以及特朗普针对伊朗的新言论推动原油价格重回每桶$80以上所共同驱动的。 所有3年期及更长期限的国债收益率均回升至5%以上，为2027年债券市场可能面临更多加息以及美联储资产负债表潜在调整营造了独特的格局。"
+      "summary": "USD/JPY closed 2026 at 162.92, marking a 3.9% gain for the year and finishing 1.07 yen below July's 40-year high of 163.99. Japan spent ¥27 trillion on intervention in 2026, though none between November 27 and December 28. The rate gap driven by the Federal Reserve's range of 4.00% to 4.25% and the Bank of Japan's rate of 1.5% creates a 2.625 percentage point difference, encouraging carry trades. Two-year Treasuries yield 4.98% compared to 1.9% for Japanese notes, while 10-year yields stand at 5.21% in the United States and 2.78% in Japan. The Bank of Japan raised rates in June, September, and December 2026 to reach 1.5%, its highest level since 1995, but the yen continued to decline. Technical support is placed at 161.98 and 160.77, with a daily close above 163.00 opening an upside target of 163.99, while keeping intervention risk high.",
+      "summary_zh": "美元对日元汇率在2026年收盘时报162.92，全年上涨3.9%，收盘价仅比7月份创下的40年高点163.99低1.07日元。 日本在2026年花费了2.7万亿日元进行干预，但在11月27日至12月28日期间没有采取任何干预措施。 美联储4.00%至4.25%的利率区间与日本银行1.5%的利率水平形成了2.625个百分点的利差，鼓励了套利交易。 美国两年期国债收益率为4.98%，而日本同期限债券收益率为1.9%，同时美国十年期国债收益率为5.21%，日本为2.78%。 日本银行在2026年6月、9月和12月进行了加息，将利率提高至1.5%这一1995年以来的最高水平，但日元依然下跌。 技术支撑位设在161.98和160.77，日线收盘若高于163.00则将打开通往163.99的上行目标，同时也维持了较高的干预风险。"
+    },
+    {
+      "date": "2027.01.02",
+      "published_at": "2027-01-02T02:18:58+09:00",
+      "headline": "Gold Price Forecast — XAU/USD Rebounds to $3,578, $3,779 Target Opens Above $3,663",
+      "source": "TradingNEWS",
+      "url": "https://www.tradingnews.com/news/gold-xau-usd-rebounds-to-3578-from-3509-low-3779-usd-target-opens-above-3663",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Spot gold ended 2026 at $3,578 an ounce after rebounding from an early Thursday low of $3,509, which was its lowest level since November 25. Front-month futures fell 17.13% in 2026 to $3,584.70, marking the worst annual loss and largest dollar-term drop on record. The late-year rebound followed reports that Washington is considering renewed military strikes on Iran, which drove Brent crude up 7.1% to $90.33 and triggered safe-haven buying despite rising Treasury yields and a stronger dollar. The Federal Reserve raised rates twice in 2026, and the 10-year Treasury yield finished at 5.21%, creating intense pressure on non-yielding bullion. Resistance for gold stands at the 10-day average of $3,601 and the swing high of $3,663, while a close below $3,509 exposes the November low of $3,426.",
+      "summary_zh": "现货黄金在2026年收盘时报每盎司$3,578，从周四早盘触及的11月25日以来最低点$3,509反弹。 主力期货在2026年下跌了17.13%，收于$3,584.70，创下自2013年以来最糟的年度表现以及有记录以来最大的美元跌幅。 年底的反弹源于华盛顿考虑对伊朗重启军事打击的报道，这推动布伦特原油上涨7.1%至$90.33，并在国债收益率上升和美元走强的情况下引发了避险买盘。 美联储在2026年两次上调政策利率，10年期美债收益率收于5.21%，对不产生收益的黄金构成了沉重压力。 黄金的阻力位在10日均线$3,601和近期摆动高点$3,663，而收盘跌破$3,509则会使11月低点$3,426重新面临考验。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T19:02:48+09:00",
+      "headline": "Bitcoin slides about 4% as Iran strike reports send oil higher",
+      "source": "PrimeXBT",
+      "url": "https://primexbt.com/news/bitcoin-slides-about-4-as-iran-strike-reports-send-oil-higher",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Bitcoin retreated at the start of 2027, sliding about 4% over a 24-hour period to trade near $49,110 after dropping as low as $48,948. The decline followed December 31 reports that President Donald Trump was weighing renewed military strikes on Iran, pushing Brent crude up 7.1% to about $90 and WTI up 5.9%. Higher energy costs and a hawkish Federal Reserve, which raised rates to 4%-4.25% in December with officials signaling further hikes, weighed on risk assets. Institutional demand faded with US spot Bitcoin ETFs registering about $902 million in net outflows from December 14 to 18, leaving the market without fresh buyers to absorb forced liquidations among leveraged traders. Chart resistance is noted around $49,825 to $50,423, while analysts at More Crypto Online and Crypto Daily identify downside support levels near $44,000 and $43,000.",
+      "summary_zh": "比特币在2027年初出现回撤，在24小时内下跌约4%，在触及$48,948的低点后交投于$49,110附近。 此次下跌紧随12月31日关于美国总统唐纳德·特朗普正在权衡对伊朗实施新一轮军事打击的报道，该报道推动布伦特原油上涨7.1%至约$90，WTI原油上涨5.9%。 更高的能源成本以及美联储的鹰派立场（美联储在12月将利率上调至4%-4.25%且官员暗示将进一步加息）对风险资产构成了压力。 机构需求有所消退，美国现货比特币ETF在12月14日至18日期间录得约$902 million的净流出，导致市场缺乏新的买盘来消化杠杆交易者的被迫平仓。 图表显示阻力位在$49,825至$50,423附近，而More Crypto Online和Crypto Daily的分析师指出下行支撑位在$44,000和$43,000附近。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T18:30:49+09:00",
+      "headline": "Four-Day Rally Ends Strongly! Dollar Rises Over 9% in 2026, Marking Best Annual Performance Since 2015",
+      "source": "Longbridge",
+      "url": "https://longbridge.com/en/news/310223406",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "The U. S. dollar closed out 2026 with its best annual performance in over a decade, driven by a hawkish Federal Reserve, capital flowing into AI investments, and periodic safe-haven demand. The U. S. Dollar Index rose 9.32% for the full year, marking its best performance since 2015, while the Bloomberg Dollar Spot Index rose 0.2% on Thursday to hit a new high since March 2025. Thursday's rally was largely driven by surging crude oil prices following reports that the U. S. is considering a new round of military strikes against Iran, which exacerbated inflation concerns and pushed up U. S. Treasury yields. Non-U. S. currencies came under broad pressure, with the euro falling 10.23% for the year, and USD/JPY climbing to 163, keeping markets alert to potential intervention by Japanese authorities. Investors attribute the dollar's strength to upward revisions in U. S. interest rate expectations, foreign capital inflows, and economic resilience.",
+      "summary_zh": "受美联储鹰派立场、资金流入人工智能投资以及阶段性避险需求的推动，美元在2026年创下了十多年来的最佳年度表现。 美元指数全年上涨9.32%，创下自2015年以来的最佳表现，而彭博美元现货指数周四上涨0.2%，创下2025年3月以来的新高。 周四的涨势主要受到原油价格飙升的推动，此前有报道称美国正考虑对伊朗采取新一轮军事打击，这加剧了通胀担忧并推高了美国国债收益率。 非美货币普遍承压，欧元全年下跌10.23%，美元兑日元攀升至163，使市场对日本当局可能采取的干预保持警惕。 投资者将美元的走强归因于美国利率预期上调、外资流入以及经济韧性。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T12:33:00+09:00",
+      "headline": "Markets are closed in Asia, set to reopen next week for new year",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/markets/stocks/news/markets-are-closed-in-asia-set-to-reopen-next-week-for-new-year/amp_articleshow/137214959.cms",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Asian markets remained closed for New Year's Day as Wall Street ended 2026 broadly lower on Thursday. The S&P 500 fell 65.83 points to 7,265.61, the Dow Jones Industrial Average dropped 441.73 points to 49,520.78, and the Nasdaq composite slid 236.65 points to 24,493.17. For the full year, the Nasdaq rose 5.4% and the Dow gained 3%. Investors tracked inflation, oil prices, currencies, Trump administration policies, and rising Treasury yields, with the 10-year Treasury yield surging to 5.21% and the 2-year yield climbing to 4.99%. Crude oil prices rose after a report that Trump administration officials met in Florida to discuss military options in Iran, sending US benchmark crude up 5.91% to USD 80.87 a barrel and Brent crude up 7.13% to USD 90.33 a barrel. Additionally, Trump signed a bill banning Chinese vehicles from the United States for at least 15 years, and Asian exchanges are expected to reopen on Monday.",
+      "summary_zh": "随着华尔街股市在周四以普遍下跌结束2026年交易，亚洲市场因元旦假期继续休市。 标普500指数下跌65.83点至7,265.61点，道琼斯工业平均指数下跌441.73点至49,520.78点，纳斯达克综合指数下跌236.65点至24,493.17点。 全年来看，纳斯达克指数上涨5.4%，道指上涨3%。 投资者密切关注通胀、油价、汇率、特朗普政府政策以及不断上升的国债收益率，其中10年期美债收益率飙升至5.21%，2年期收益率攀升至4.99%。 在有报道称特朗普政府官员在佛罗里达州会晤讨论对伊朗的军事选项后，原油价格上涨，美国基准原油上涨5.91%至USD 80.87每桶，布伦特原油上涨7.13%至USD 90.33每桶。 此外，特朗普签署了一项禁止中国车辆进入美国至少15年的法案，亚洲各大交易所预计将于周一重新开市。"
+    },
+    {
+      "date": "2027.01.01",
+      "published_at": "2027-01-01T08:00:15+09:00",
+      "headline": "Why Japan’s yen could stage a comeback in 2027 – despite a hawkish Fed",
+      "source": "South China Morning Post",
+      "url": "https://www.scmp.com/economy/policy/article/3379939/japans-yen-may-finally-rebound-2027-us-dollar-could-make-it-bumpy-ride",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Japan’s yen may finally rebound in 2027, though analysts warn that a strong US dollar could make it a bumpy ride. A wide interest rate gap between Japan and the US has been the primary driver of the yen’s weakness, as investors favour higher-yielding dollar assets over lower-return Japanese ones. Markets widely expect the Bank of Japan to raise interest rates again in 2027, extending a tightening cycle that included three rate increases in 2026 amid the yen's slide.",
+      "summary_zh": "日本央行可能在2027年迎来反弹，不过分析师警告称，强势美元可能会让这一过程充满波折。 日美之间巨大的利率差距一直是日元疲软的主要驱动因素，因为投资者更倾向于收益率更高的美元资产，而非回报较低的日本资产。 市场普遍预计日本央行将在2027年再次加息，从而延续在日元下滑期间于2026年实施三次加息的紧缩周期。"
     },
     {
       "date": "2027.01.01",
@@ -199,52 +243,8 @@
       "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Financial markets in 2026 were defined by a major reversal in interest rate expectations as the Federal Reserve raised rates to 4.00%-4.25% amid persistent inflation, higher energy prices, and geopolitical conflicts involving Iran. Despite headwinds including rising government borrowing costs and questions over AI investment sustainability, major US stock indices finished the year higher, with the Dow rising 3.04% to 49,525.96, the S&P 500 up 6.14% to 7,265.61, the Nasdaq Composite up 5.38% to 24,493.17, the Russell 2000 up 5.62% to 2,621.44, and the Nasdaq 100 up 7.98% to 27,264.36. The US dollar index recorded its strongest annual performance since 2015 with a gain of approximately 9.3%, supported by higher yields and safe-haven demand, while the bond market experienced significant yield surges and curve flattening.",
-      "summary_zh": "2026年金融市场的特点是利率预期发生重大逆转，美联储在持续高通胀、能源价格上涨以及涉伊地缘政治冲突的背景下，将利率上调至4.00%-4.25%区间。 尽管面临政府借贷成本上升和人工智能投资可持续性等不利因素，美国主要股票指数仍以涨势收官：道琼斯工业平均指数上涨3.04%至49,525.96点，标普500指数上涨6.14%至7,265.61点，纳斯达克综合指数上涨5.38%至24,493.17点，罗素2000指数上涨5.62%至2,621.44点，纳斯达克100指数上涨7.98%至27,264.36点。 受收益率走高和避险需求支撑，美元指数录得2015年以来最强劲的年度表现，涨幅约为9.3%，而债券市场则经历了显著的收益率飙升和收益率曲线平坦化。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T06:02:05+09:00",
-      "headline": "Silver rebounds toward $42 with gold despite higher yields",
-      "source": "PrimeXBT",
-      "url": "https://primexbt.com/news/silver-rebounds-toward-42-with-gold-despite-higher-yields",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "On the morning of December 31, precious metals rebounded as silver climbed $1.4924 or 3.69% to $41.9510 and gold rose about 0.82% to $3,553.90, drawing year-end buying despite higher yields and a stronger dollar driven by hawkish Federal Reserve expectations. These snapshot levels reflected thin holiday liquidity rather than live afternoon quotes. In broader trade policy and market news, President Donald Trump raised the US tariff on Canadian passenger vehicles and auto parts to 35% from 25%, Nvidia shares declined amid a Singapore chip-diversion probe and reported order cancellations, and crypto startups raised reduced funds through fewer deals in 2026.",
-      "summary_zh": "12月31日上午，贵金属价格反弹，其中白银上涨$1.4924或3.69%至$41.9510，黄金上涨约0.82%至$3,553.90。 尽管美联储鹰派预期推动收益率走高且美元走强，贵金属仍吸引了年底买盘。 这些价格快照反映的是假期交投清淡时的行情，而非实时的午盘报价。 在更广泛的贸易政策和市场动态方面，美国总统唐纳德·特朗普将加拿大乘用车及汽车零部件的美国关税从25%提高到35%；英伟达股价因新加坡芯片流向调查及报道的订单取消而下跌；2026年加密货币初创公司通过较少轮次的交易筹集了较少的资金。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T04:30:00+09:00",
-      "headline": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
-      "source": "Nikkei Asia",
-      "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Japan's currency closed 2026 down against the US dollar for the first time in two years, finishing weaker than 160 per dollar for the first time in 40 years. The yen ended the year about 6.5 yen weaker compared to the end of 2025, pressured by structural economic factors in Japan and a strong greenback, even as one-way bets against the currency subsided.",
-      "summary_zh": "日本货币在2026年兑美元汇率两年内首次收跌，40年来首次收于1美元兑160日元弱方。 受日本国内结构性经济因素以及强势美元的压力，日元收盘时较2025年底走弱约6.5日元，不过当时针对该货币的单边押注已有所减弱。"
-    },
-    {
-      "date": "2027.01.01",
-      "published_at": "2027-01-01T03:02:00+09:00",
-      "headline": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The Invesco DB US Dollar Index Bullish Fund outperformed the SPDR S&P 500 ETF in 2026, with UUP up about 10.8% on price through December 30 compared to about 7.0% for SPY, translating to a return of about 13.5% versus 8.2% with payouts. UUP holds futures on the US Dollar Index, which tracks the dollar against six currencies, and benefited from Fed rate hikes after oil prices jumped following a US attack on Iran in late February. Amova Asset Management's Peter Graf noted the dollar's strength, while Franklin Templeton's Tracy Chen warned that bullish positions are crowded, a view disputed by Lord Abbett's Leah Traub.",
-      "summary_zh": "景顺美元指数看涨基金（Invesco DB US Dollar Index Bullish Fund）在2026年的表现超过了SPDR标普500ETF。 截至12月30日，UUP的价格年内上涨约10.8%，而SPY上涨约7.0%；若计入派息，UUP的回报率约为13.5%，SPY则约为8.2%。 UUP持有跟踪美元兑六种货币表现的美元指数期货，并在2月底美国袭击伊朗导致油价飙升后受益于美联储的加息。 Amova资产管理公司的彼得·格拉夫指出美元表现强劲，而富兰克林邓普顿的特雷西·陈则警告称看涨头寸拥挤，这一观点遭到了Lord Abbett公司的莉亚·特劳布的反驳。"
-    },
-    {
-      "date": "2026.12.31",
-      "published_at": "2026-12-31T23:58:00+09:00",
-      "headline": "Current price of gold as of December 31, 2026",
-      "source": "Fortune",
-      "url": "https://fortune.com/article/current-price-of-gold-12-31-2026/",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "As of 9:55 a. m. Eastern Time on December 31, 2026, gold was priced at $3,573 per ounce, marking a $29 increase from the previous day at the same hour and a $760 decrease compared to one year ago. Gold is often favored as a low-risk asset during economic uncertainty and a store of value, though stocks yielded an average annual return of 10.7% between 1971 and 2024 compared to gold's 7.9%. The spot price reflects the current over-the-counter market price for immediate delivery, helping track demand and market trends. The price spread represents the difference between the buying ask price and selling bid price, with narrower spreads indicating higher liquidity and demand. Investment methods include physical gold bars, coins, jewelry, futures contracts, mutual funds, and exchange-traded funds (ETFs). James Taska, a fee-based financial advisor, states that from a financial advisor's viewpoint, it is much easier to rebalance a client's allocation of gold if it is owned as an exchange-traded fund (ETF), and the spread when attempting to buy and sell gold can be quite variable and wide. Gold prices have surged over 25% since early 2025, driven by inflation and uncertainty, leading many experts to view it as a helpful diversification tool.",
-      "summary_zh": "截至2026年12月31日东部时间上午9:55，黄金价格为每盎司$3,573美元，较前一天同一时间上涨$29美元，比一年前下降$760美元。 黄金常在经济不确定时期被视为低风险资产和价值储存手段，而1971年至2024年间股票的平均年回报率为10.7%，黄金则为7.9%。 现货价格是指场外市场即时买卖的当前价格，有助于追踪需求和市场走势。 价格价差是买入价与卖出价之间的差额，较小的价差表明市场流动性更好且需求增加。 投资方式包括实物金条、金币、珠宝、期货合约、共同基金和交易所交易基金（ETF）。 收费型财务顾问詹姆斯·塔斯卡表示，从财务顾问的角度来看，如果黄金以交易所交易基金（ETF）的形式拥有，重新平衡客户的黄金配置会容易得多，且在尝试买卖黄金时的价差可能会相当可变且宽泛。 在通货膨胀和不确定性的推动下，自2025年初以来黄金价格已飙升超过25%，许多专家认为这是进行多元化投资的良机。"
+      "summary": "Financial markets in 2026 experienced a major reversal in interest rate expectations, shifting from anticipated Federal Reserve easing to the Fed raising rates to 4.00%–4.25% amid stubborn inflation. The year was marked by a war with Iran, global energy supply disruptions, tariffs, rising government borrowing costs, and questions regarding the AI investment boom. Despite these challenges, major US stock indices finished higher, with the Dow Jones Industrial Average up 3.04% to 49,525.96, the S&P 500 up 6.14% to 7,265.61, the Nasdaq Composite up 5.38% to 24,493.17, the Russell 2000 up 5.62% to 2,621.44, and the Nasdaq 100 up 7.98% to 27,264.36. European and several Asian stock markets outperformed US counterparts. The US dollar index posted its strongest annual performance since 2015 with a 9.3% gain, supported by the Fed's rate hikes, US economic resilience, geopolitical uncertainty, and higher energy prices. Treasury yields surged significantly, causing a bear flattening of the yield curve as the 2-year to 10-year spread narrowed to around 22 basis points. In the equity sectors, energy was the runaway winner due to surging crude oil prices, while health care, consumer staples, and information technology also finished higher despite fourth-quarter selling pressure. Meanwhile, gold, silver, and Bitcoin suffered major losses.",
+      "summary_zh": "2026年金融市场经历了利率预期的重大逆转，随着通货膨胀持续居高不下，美联储的政策从预期的进一步宽松转向将利率上调至4.00%–4.25%，交易员并开始计入2027年进一步收紧的预期。 伊朗战争、全球能源供应中断、关税、政府借贷成本上升以及对人工智能投资热潮可持续性的质疑，共同构成了动荡的一年。 尽管面临这些阻力，美国主要股指全年仍维持涨势：道琼斯工业平均指数上涨3.04%至49,525.96点，标普500指数上涨6.14%至7,265.61点，纳斯达克综合指数上涨5.38%至24,493.17点，罗素2000指数上涨5.62%至2,621.44点，纳斯达克100指数上涨7.98%至27,264.36点，同时欧洲和部分亚洲股市表现超越美国同行。 美元指数上涨约9.3%，创下2015年以来最强劲的年度表现，主要受到美联储加息、美国经济韧性、地缘政治不确定性以及较高能源价格的支撑。 美国国债收益率飙升，2年期与10年期收益率利差从71个基点收窄至22个基点左右，导致收益率曲线显著熊市平坦化。 在标普500板块中，受原油价格飙升推动，能源板块成为最大赢家，而医疗保健、日常消费品和信息技术板块在经历第四季度抛售压力后全年也录得上涨，而黄金、Sliver和比特币则遭遇惨重损失。"
     }
   ]
 }
